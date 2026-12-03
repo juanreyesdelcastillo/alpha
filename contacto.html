@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto · Alpha Administración</title>
+<meta name="description" content="Solicita información. Oficinas en Conkal, Mérida y en Playa del Carmen. Teléfono y WhatsApp 999-394-4671.">
+<meta name="theme-color" content="#545A2F">
+<meta property="og:title" content="Contacto · Alpha Administración">
+<meta property="og:description" content="Solicita información. Oficinas en Conkal, Mérida y en Playa del Carmen. Teléfono y WhatsApp 999-394-4671.">
+<link rel="icon" href="assets/marca/icono.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contacto">
+<div data-site-header></div>
+
+<main>
+<section data-sub="assets/oficinas/oficina-7.webp"><h1>Solicita <b>información</b></h1><p class="lead">Completa los datos y nos comunicaremos contigo.</p></section>
+  <section class="section"><div class="container two" style="align-items:start">
+    <form class="form" data-asunto="Solicitud de información" data-reveal>
+      <label>Nombre<input name="Nombre" required autocomplete="name"></label><label>Teléfono<input type="tel" name="Teléfono" required autocomplete="tel"></label>
+      <label>Ciudad<select name="Ciudad" required><option value="">Selecciona una ciudad</option><option>Playa del Carmen</option><option>Mérida</option><option>Tulum</option><option>Cancún</option></select></label>
+      <label>Condominio<select name="Condominio" required><option value="">Selecciona el tipo</option><option>Condominio vertical</option><option>Condominio horizontal</option></select></label>
+      <label class="full">Mensaje (opcional)<textarea name="Mensaje" rows="4"></textarea></label>
+      <div class="actions full"><button class="btn" value="wa"><i data-icon="whatsapp"></i> Enviar por WhatsApp</button><button class="btn btn--line" value="correo"><i data-icon="mail"></i> Por correo</button></div>
+    </form>
+    <div class="stack"><h2 class="title" data-reveal>O escríbenos <b>directo</b></h2><div class="ways" id="ways" data-reveal></div></div>
+  </div></section>
+  <section class="section section--white"><div class="container">
+    <div class="head"><h2 class="title" data-reveal>Nuestras <b>oficinas</b></h2></div>
+    <div class="map" data-reveal><div class="map__b" id="mapb"></div><iframe title="Mapa de la oficina" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    <div class="gal" data-gal style="margin-top:22px"><button type="button" aria-label="Ampliar foto 1 de la oficina"><img src="assets/oficinas/oficina-1.webp" alt="Oficina Alpha" loading="lazy"></button><button type="button" aria-label="Ampliar foto 2 de la oficina"><img src="assets/oficinas/oficina-2.webp" alt="Oficina Alpha" loading="lazy"></button><button type="button" aria-label="Ampliar foto 3 de la oficina"><img src="assets/oficinas/oficina-3.webp" alt="Oficina Alpha" loading="lazy"></button><button type="button" aria-label="Ampliar foto 4 de la oficina"><img src="assets/oficinas/oficina-4.webp" alt="Oficina Alpha" loading="lazy"></button><button type="button" aria-label="Ampliar foto 5 de la oficina"><img src="assets/oficinas/oficina-5.webp" alt="Oficina Alpha" loading="lazy"></button><button type="button" aria-label="Ampliar foto 6 de la oficina"><img src="assets/oficinas/oficina-6.webp" alt="Oficina Alpha" loading="lazy"></button><button type="button" aria-label="Ampliar foto 7 de la oficina"><img src="assets/oficinas/oficina-7.webp" alt="Oficina Alpha" loading="lazy"></button><button type="button" aria-label="Ampliar foto 8 de la oficina"><img src="assets/oficinas/oficina-8.webp" alt="Oficina Alpha" loading="lazy"></button></div>
+  </div></section>
+</main>
+
+<div data-site-footer></div>
+
+<script src="js/data.js"></script>
+<script src="js/condominios.js"></script>
+<script>
+AL.fillers = [function () {
+const C = AL.CONTACT, way = (h, i, b, s) => '<a href="' + h + '"' + (h.startsWith('http') ? ' target="_blank" rel="noopener"' : '') + '>' + AL.icon(i) + '<span><b>' + b + '</b><small>' + s + '</small></span></a>';
+  document.querySelector('#ways').innerHTML = way(C.phoneHref, 'phone', C.phone, 'Teléfono') + way(AL.wa(), 'whatsapp', C.phone, 'WhatsApp') + way('mailto:' + C.email, 'mail', C.email, 'Correo') + way(C.instagram, 'instagram', C.igHandle, 'Instagram') + way(C.facebook, 'facebook', 'Alpha Administración', 'Facebook');
+  const m = document.querySelector('#mapb'), fr = document.querySelector('.map iframe');
+  m.innerHTML = AL.OFICINAS.map(o => '<button type="button"><b>' + o.n + '</b><span>' + o.dir + '</span></button>').join('') + '<a class="btn btn--lime" target="_blank" rel="noopener">' + AL.icon('pin') + ' Cómo llegar</a>';
+  const bs = [...m.querySelectorAll('button')], go = (i) => { bs.forEach((b, j) => b.setAttribute('aria-pressed', i === j)); fr.src = AL.OFICINAS[i].map; m.querySelector('a').href = AL.OFICINAS[i].link; };
+  bs.forEach((b, i) => { b.onclick = () => go(i); }); go(0);
+}];
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

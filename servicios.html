@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicios · Alpha Administración</title>
+<meta name="description" content="Claridad financiera, respaldo legal, respaldo fiscal e infraestructura para tu condominio. Certificaciones CANACO SERVYTUR y REPSE.">
+<meta name="theme-color" content="#545A2F">
+<meta property="og:title" content="Servicios · Alpha Administración">
+<meta property="og:description" content="Claridad financiera, respaldo legal, respaldo fiscal e infraestructura para tu condominio. Certificaciones CANACO SERVYTUR y REPSE.">
+<link rel="icon" href="assets/marca/icono.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="servicios">
+<div data-site-header></div>
+
+<main>
+<section data-sub="assets/condominios/midtown-3.webp"><h1>Descubre la <b>excelencia</b></h1><p class="lead">En administración de condominios con Alpha Administración.</p><a class="btn btn--lime" href="contacto.html">Agenda tu cita <i data-icon="arrow"></i></a></section>
+  <section class="svc" data-pin><div class="svc__pin"><div class="container svc__g"><nav class="svc__n" aria-label="Servicios"></nav><div class="svc__s"></div></div></div></section>
+  <section class="grow" data-pin><div class="grow__pin"><img src="assets/condominios/menesse-8.webp" alt="Atardecer desde Menesse"><div class="grow__t"><h2>Dormir <b>tranquilos</b> y confiados</h2><p>En la correcta administración financiera de su comunidad.</p></div></div></section>
+  <section class="section section--olive"><div class="container two"><div class="stack"><h2 class="title" data-reveal>Nuestras <b>certificaciones</b></h2><p class="lead" data-reveal>CANACO SERVYTUR y Registro de Prestadores de Servicios Especializados u Obras Especializadas (REPSE).</p></div>
+    <div class="certs" data-stagger><div class="cert"><img src="assets/marca/cert-1.png" alt="CANACO SERVYTUR"></div><div class="cert"><img src="assets/marca/cert-2.png" alt="REPSE"></div></div></div></section>
+  <section class="section"><div class="container two">
+    <div class="stack"><h2 class="title" data-reveal>¿Por qué <b>elegirnos?</b></h2><p class="lead" data-reveal>Nuestro compromiso radica en brindar la certeza y la tranquilidad necesarias para que disfruten plenamente de su lugar de residencia.</p><p class="lead" data-reveal>Cada nueva experiencia enriquece nuestra trayectoria, permitiéndonos mantener una constancia y estabilidad que nos avalan para trabajar con y para ustedes.</p>
+      <div class="nums"><div><strong data-count="3200" data-pre="+">+3,200</strong><span>clientes en diversos condominios</span></div></div></div>
+    <div class="arch" data-reveal="wipe"><img src="assets/condominios/prana-5.webp" alt="Alberca de Prana" data-px=".08" loading="lazy"></div>
+  </div></section>
+  <section class="section"><div class="container"><div class="cta" data-reveal><i class="floors" data-chev="10" data-fill></i>
+    <h2>Encuentra tu siguiente destino de <b>calidad</b></h2><p>Servicios administrativos con nosotros.</p>
+    <div class="actions"><a class="btn" style="--hv:var(--olive-900)" href="contacto.html">Agenda tu cita <i data-icon="arrow"></i></a><a class="btn btn--line" style="--hv:var(--olive-900)" data-wa><i data-icon="whatsapp"></i> WhatsApp</a></div>
+  </div></div></section>
+</main>
+
+<div data-site-footer></div>
+
+<script src="js/data.js"></script>
+<script src="js/condominios.js"></script>
+<script>
+AL.fillers = [function () {
+document.querySelector('.svc__n').innerHTML = AL.SERVICIOS.map((s, i) => '<button type="button"><span class="key">' + (i + 1) + '</span>' + s.n + '</button>').join('');
+  document.querySelector('.svc__s').innerHTML = AL.SERVICIOS.map((s, i) => '<article class="svc__p"><button type="button" class="svc__h" aria-expanded="false">' + AL.icon(s.icon) + s.n + '</button><div class="svc__c"><div class="svc__i"><div class="svc__x"><h2>' + s.n + '</h2><p class="svc__l">' + s.t + '</p>' +
+    (s.tags ? '<div class="fichas">' + s.tags.map((t, j) => '<span style="--j:' + j + '">' + t + '</span>').join('') + '</div>' : '') + (s.eq ? '<h3>' + s.eq + '</h3>' + s.p.map(t => '<p>' + t + '</p>').join('') + '<a class="btn btn--sm" data-wa="' + s.wa + '">' + AL.icon('whatsapp') + ' Consultar</a>' : '') + '</div><img src="' + s.img + '" alt=""></div></div></article>').join('');
+}];
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

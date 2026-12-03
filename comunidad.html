@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comunidad · Alpha Administración</title>
+<meta name="description" content="Cuidado, mantenimiento y convivencia: ideas para construir una comunidad más consciente. Envíanos tus sugerencias.">
+<meta name="theme-color" content="#545A2F">
+<meta property="og:title" content="Comunidad · Alpha Administración">
+<meta property="og:description" content="Cuidado, mantenimiento y convivencia: ideas para construir una comunidad más consciente. Envíanos tus sugerencias.">
+<link rel="icon" href="assets/marca/icono.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="comunidad">
+<div data-site-header></div>
+
+<main>
+<section data-sub="assets/condominios/la-rejoyada-3.webp"><h1>Construir una <b>convivencia</b> más consciente</h1><p class="lead">Tu condominio también lo forman los pasillos, las instalaciones, los acuerdos y las personas con quienes compartes el espacio.</p></section>
+  <section class="section"><div class="container"><div class="blue">
+    <img src="assets/condominios/midtown-5.webp" alt="Áreas comunes de un condominio" loading="lazy">
+    <svg viewBox="0 0 1000 530" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 190H1000M170 0V530M830 0V530M0 440H1000"/><circle pathLength="1" cx="520" cy="300" r="210"/><circle pathLength="1" cx="520" cy="300" r="110"/><path pathLength="1" d="M170 530L520 300L1000 60"/></svg>
+    <p class="blue__cap" id="cap">Un solo condominio, diferentes áreas por atender</p>
+    <button class="spot" style="--l:22%;--t:78%" data-t="Planear los mantenimientos ayuda a conservar los espacios">Mantenimiento</button><button class="spot" style="--l:72%;--t:34%" data-t="Cuidar tanto lo que se registra en papel como lo que sucede en las instalaciones">Instalaciones</button><button class="spot" style="--l:52%;--t:60%" data-t="Revisar, prevenir y mantener cada espacio funcional">Áreas comunes</button>
+  </div></div></section>
+  <section class="word"><div class="container word__s"><div class="word__l" data-reveal><span style="background-image:linear-gradient(rgba(55,61,28,.42),rgba(55,61,28,.42)),url(assets/condominios/prana-5.webp)">Prevenir</span></div><div class="word__l" data-reveal><span style="background-image:linear-gradient(rgba(55,61,28,.42),rgba(55,61,28,.42)),url(assets/condominios/menesse-4.webp)">Mantener</span></div><div class="word__l" data-reveal><span style="background-image:linear-gradient(rgba(55,61,28,.42),rgba(55,61,28,.42)),url(assets/condominios/la-rejoyada-3.webp)">Convivir</span></div></div></section>
+  <section class="section section--white"><div class="container">
+    <div class="split"><h2 class="title" data-reveal>Cada espacio cuenta, <b>cada cuidado suma</b></h2><a class="btn" href="https://www.instagram.com/administracionalpha" target="_blank" rel="noopener"><i data-icon="instagram"></i> @administracionalpha</a></div>
+    <div class="posts" data-stagger id="posts"></div>
+  </div></section>
+  <section class="section section--olive" id="sugerencias"><div class="container two">
+    <div class="stack"><h2 class="title" data-reveal>Tus <b>sugerencias</b></h2><p class="lead" data-reveal>Valoramos tu opinión. Envíanos tus sugerencias para tener una retroalimentación efectiva. ¡Gracias por formar parte de nuestra experiencia!</p></div>
+    <form class="form" data-asunto="Sugerencias" data-reveal><label>Nombre<input name="Nombre" required autocomplete="name"></label><label>Correo<input type="email" name="Correo" required autocomplete="email"></label><label class="full">Teléfono con lada<input type="tel" name="Teléfono" autocomplete="tel"></label><label class="full">Sugerencias y comentarios<textarea name="Sugerencias" rows="4" required></textarea></label>
+      <div class="actions full"><button class="btn" value="wa"><i data-icon="whatsapp"></i> Enviar por WhatsApp</button><button class="btn btn--line" value="correo"><i data-icon="mail"></i> Por correo</button></div></form>
+  </div></section>
+</main>
+
+<div data-site-footer></div>
+
+<script src="js/data.js"></script>
+<script src="js/condominios.js"></script>
+<script>
+AL.fillers = [function () {
+const C = 'assets/condominios/';
+  document.querySelector('#posts').innerHTML = [
+    [C + 'menesse-4.webp', 'Cada <b>reporte</b> merece seguimiento'], ['', 'Un edificio no se mantiene solo. Planear los mantenimientos, utilizar los recursos de manera eficiente y cuidar las instalaciones ayuda a conservar los espacios y a reducir riesgos innecesarios.', ''],
+    [C + 'bali-mallorca-7.webp', 'Cuidar va más allá de <b>limpiar</b>'], [C + 'prana-3.webp', 'Hay cosas que deberían sentirse, <b>no preocuparnos</b>'], ['', 'Administrar también es hacer las preguntas correctas: ¿qué urge? ¿qué se puede prevenir?', 'post--lime'], [C + 'naab-8.webp', 'Las decisiones cotidianas influyen en el <b>futuro</b> de una comunidad'],
+    [C + 'mistiq-gardens-5.webp', 'Construir una <b>convivencia</b> más consciente'], ['', 'La administración de un condominio requiere cuidar tanto lo que se registra en papel como lo que sucede en sus instalaciones.', 'post--white'], [C + 'lirium-3.webp', 'Tu comunidad, <b>nuestra prioridad</b>']
+  ].map(p => p[0] ? '<article class="post post--img"><img src="' + p[0] + '" alt="" loading="lazy" width="1400" height="' + 1050 + '" style="aspect-ratio:4/5;object-fit:cover;height:auto"><p>' + p[1] + '</p></article>' : '<article class="post post--txt ' + p[2] + '"><p>' + p[1] + '</p></article>').join('');
+  const cap = document.querySelector('#cap'), sp = [...document.querySelectorAll('.spot')];
+  sp.forEach(s => { s.onclick = s.onmouseenter = () => { sp.forEach(x => x.classList.toggle('is-on', x === s)); cap.textContent = s.dataset.t; }; });
+}];
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
