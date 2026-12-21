@@ -11,7 +11,7 @@
 <meta property="og:image" content="assets/condominios/mistiq-gardens-2.webp">
 <link rel="icon" href="assets/marca/icono.png">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin-wdth-normal.woff2" crossorigin>
-<link rel="stylesheet" href="css/alpha.css">
+<link rel="stylesheet" href="css/alpha.css?v=2">
 </head>
 <body data-page="inicio">
 <div data-site-header></div>
@@ -95,9 +95,9 @@
 
 <div data-site-footer></div>
 
-<script src="js/data.js"></script>
-<script src="js/condominios.js"></script>
-<script src="js/mapa.js"></script>
+<script src="js/data.js?v=2"></script>
+<script src="js/condominios.js?v=2"></script>
+<script src="js/mapa.js?v=2"></script>
 <script>
 AL.fillers = [function () {
   const keys = Object.keys(AL.CIUDADES), $ = (s) => document.querySelector(s), H = ['contable', 'legal', 'fiscal', 'infraestructura'];
@@ -124,6 +124,6 @@ AL.fillers = [function () {
   $('#dir').innerHTML = AL.NAV.map(n => '<a href="' + n.href + '" data-img="' + n.img + '"><span class="key">' + n.piso + '</span><h3>' + n.label + '</h3><p>' + n.desc + '</p>' + AL.icon('arrow') + '</a>').join('') + '<div class="dir__peek" aria-hidden="true"></div>';
 }];
 </script>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>
