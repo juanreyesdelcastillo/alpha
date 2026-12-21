@@ -162,7 +162,7 @@ html:not(.is-loaded) .diag--2{transform:translate(50%,50%)}
 .cifra span{display:block;margin-top:10px;color:rgba(255,255,255,.78);font-size:.95rem}
 
 /* Mapa: se acerca a las cuatro ciudades al entrar en pantalla (sin fijar el scroll) */
-.mapa{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,60px);align-items:center}
+.mapa{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);min-width:0;gap:clamp(24px,4vw,60px);align-items:center}
 .mapa__s{height:min(70vh,600px);overflow:hidden;background:#E6EBE0;clip-path:polygon(0 6%,50% 0,100% 6%,100% 100%,0 100%)}
 .mapa__s svg{width:100%;height:100%}
 .mx path{fill:#FAFBF6;stroke:#C9CDB4;stroke-width:1;vector-effect:non-scaling-stroke}
@@ -190,7 +190,7 @@ html:not(.is-loaded) .diag--2{transform:translate(50%,50%)}
 .mapa__f strong{display:block;font-variation-settings:'wdth' 125;font-weight:760;font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.02;color:var(--noche)}
 .mapa__f strong::after{content:"";display:block;width:40px;height:4px;background:var(--lima);margin:12px 0 8px}
 .mapa__f span{color:var(--gris);font-weight:560}
-.mapa__l{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px}
+.mapa__l{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:20px}
 .mapa__l a{aspect-ratio:1.15;border:1px solid var(--linea);display:grid;place-items:center;background:var(--blanco);transition:border-color .3s,transform .3s}
 .mapa__l a:hover{border-color:var(--olivo);transform:translateY(-3px)}
 .mapa__l img{width:100%;height:100%;object-fit:contain;padding:5px}
@@ -474,7 +474,8 @@ html:not(.is-loaded) .diag--2{transform:translate(50%,50%)}
   .tab{flex:none;border:1.5px solid var(--linea);border-radius:40px;padding:10px 18px;font-size:1rem}
   .tab .bar{display:none}
   .tab[aria-selected=true]{padding-left:18px;background:var(--noche);border-color:var(--noche);color:var(--blanco)}
-  .dir a{grid-template-columns:48px 1fr 26px;gap:14px}
+  .dir a{grid-template-columns:44px minmax(0,1fr) 24px;gap:12px}
+  .dir a h3{font-size:clamp(1.35rem,7.4vw,1.9rem)}
   .dir a p,.dir__peek{display:none}
   .mapa{display:flex;flex-direction:column;align-items:stretch;gap:14px}
   .mapa__t{display:contents}
@@ -520,3 +521,4 @@ html:not(.is-loaded) .diag--2{transform:translate(50%,50%)}
   .foto::before{display:none}
 }
 .condo[hidden]{display:none}
+html,body{overflow-x:clip}

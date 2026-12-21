@@ -10,7 +10,7 @@
 <meta property="og:description" content="Los condominios que administramos en Playa del Carmen, Mérida, Tulum y Cancún.">
 <link rel="icon" href="assets/marca/icono.png">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin-wdth-normal.woff2" crossorigin>
-<link rel="stylesheet" href="css/alpha.css?v=2">
+<link rel="stylesheet" href="css/alpha.css?v=3">
 </head>
 <body data-page="condominios">
 <div data-site-header></div>
@@ -34,8 +34,8 @@
 
 <div data-site-footer></div>
 
-<script src="js/data.js?v=2"></script>
-<script src="js/condominios.js?v=2"></script>
+<script src="js/data.js?v=3"></script>
+<script src="js/condominios.js?v=3"></script>
 <script>
 AL.fillers = [function () {
   const keys = Object.keys(AL.CIUDADES), FOTO = { playa: 'ciudad-playa', merida: 'ciudad-merida', tulum: 'ciudad-tulum', cancun: 'ciudad-cancun' };
@@ -45,7 +45,7 @@ AL.fillers = [function () {
   document.querySelector('#directorio').innerHTML = keys.map(k => '<section class="sede" id="' + k + '"><div class="sede-head"><img src="assets/sitio/' + FOTO[k] + '.webp" alt="" loading="lazy"><div class="container"><h2>' + AL.CIUDADES[k].n + '</h2><p><span data-cuenta>' + n(of(k)) + '</span>' + ofi(k) + '</p></div></div><div class="container"><div class="cgrid">' + of(k).map(AL.card).join('') + '</div></div></section>').join('');
 }];
 </script>
-<script src="js/main.js?v=2"></script>
+<script src="js/main.js?v=3"></script>
 <script>
 (function () {
   const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
