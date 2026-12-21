@@ -3,57 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contacto · Alpha Administración</title>
-<meta name="description" content="Solicita información sobre la administración de tu condominio. Oficinas en Mérida y Playa del Carmen.">
-<meta name="theme-color" content="#0A1B03">
-<meta property="og:title" content="Contacto · Alpha Administración">
-<meta property="og:description" content="Solicita información sobre la administración de tu condominio. Oficinas en Mérida y Playa del Carmen.">
+<title>Contacto | Alpha Administración</title>
+<meta name="claude:search" content="Sitio web de Alpha Administración, empresa de administración profesional de condominios en Mérida, Cancún, Playa del Carmen y Tulum. Varias páginas: inicio, nosotros, servicios, condominios por ciudad con galerías y contacto. Diseño oscuro con fotografía y chevrones verde olivo.">
+<meta name="description" content="Solicita una propuesta de administración para tu condominio. WhatsApp y teléfono 999 394 4671. Oficinas en Mérida y Playa del Carmen.">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/marca/icono.png">
+<meta property="og:title" content="Contacto | Alpha Administración">
+<meta property="og:description" content="Solicita una propuesta de administración para tu condominio. WhatsApp y teléfono 999 394 4671. Oficinas en Mérida y Playa del Carmen.">
+<meta property="og:image" content="assets/fotos/oficina-2.webp">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin-wdth-normal.woff2" crossorigin>
-<link rel="stylesheet" href="css/alpha.css?v=3">
+<link rel="preload" as="image" href="assets/fotos/oficina-2.webp">
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(assets/fonts/archivo-latin-wdth-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(assets/fonts/archivo-latin-ext-wdth-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+</style>
+<link rel="stylesheet" href="css/alpha.css?v=4">
+<link rel="stylesheet" href="css/extras.css?v=4">
 </head>
-<body data-page="contacto">
-<div data-site-header></div>
-
+<body>
+<div class="progreso" aria-hidden="true"></div>
+<div class="cortina" aria-hidden="true"><i></i><i></i><svg viewBox="0 0 240 300"><polygon points="0,52 120,0 240,52 240,78 120,26 0,78"/><polygon points="0,122 120,70 240,122 240,148 120,96 0,148"/><polygon points="0,192 120,140 240,192 240,218 120,166 0,218"/></svg></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Alpha Administración, inicio"><img src="assets/marca/logo-color.png" alt="Alpha Administración" width="473" height="200"></a>
+    <nav id="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="condominios.html">Condominios</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <a class="btn btn-olivo js-wa" href="#" data-msg="Hola Alpha Administración, quiero una propuesta de administración para mi condominio.">Solicitar propuesta</a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
 <main>
-  <section data-sub="assets/stock/contacto-reunion.webp" data-alt="Reunión con una asesora en una oficina" data-pos="88% 25%"><h1>Solicita información</h1><p class="lead">Completa los datos y nos comunicaremos contigo. También puedes visitarnos en nuestras oficinas de Mérida y Playa del Carmen.</p></section>
+<section class="phero">
+  <div class="media"><div class="hero-foto" style="background-image:url('assets/stock/contacto-reunion.webp');background-position:85% 25%" role="img" aria-label="Reunión con una asesora en una oficina"></div><i class="diag d1"></i><i class="diag d2"></i></div>
+  <div class="wrap">
+    <h1><span class="l"><span>Hablemos de tu condominio.</span></span></h1>
+    <p class="lead fade d1">Cuéntanos de tu desarrollo y te preparamos una propuesta de administración a la medida. También puedes visitarnos en nuestras oficinas.</p>
+    
+  </div>
+</section>
 
-  <section class="section section--niebla"><div class="container cto">
-    <form class="form" data-asunto="Solicitud de información" data-reveal>
-      <h2 class="full" style="font-size:clamp(1.6rem,2.4vw,2.2rem);margin-bottom:8px">Cuéntanos de tu condominio</h2>
-      <label>Nombre<input name="Nombre" required autocomplete="name"></label><label>Teléfono<input type="tel" name="Teléfono" required autocomplete="tel"></label>
-      <label>Ciudad<select name="Ciudad" required><option value="">Selecciona una ciudad</option><option>Playa del Carmen</option><option>Mérida</option><option>Tulum</option><option>Cancún</option></select></label>
-      <label>Condominio<select name="Condominio" required><option value="">Selecciona el tipo</option><option>Condominio vertical</option><option>Condominio horizontal</option></select></label>
-      <label class="full">Mensaje (opcional)<textarea name="Mensaje" rows="4"></textarea></label>
-      <div class="actions full"><button class="btn" value="wa"><i data-icon="whatsapp"></i> Enviar por WhatsApp</button><button class="btn btn--line" value="correo"><i data-icon="mail"></i> Por correo</button></div>
-      <p class="nota full">Tu mensaje se abre en WhatsApp o en tu correo, listo para enviarse a nuestro equipo.</p>
-    </form>
-    <div>
-      <figure class="foto cto__foto"><img style="object-position:50% 35%" src="assets/stock/contacto-atencion.webp" alt="Asesoras atendiendo llamadas" loading="lazy"></figure>
-      <h2 class="title" style="font-size:clamp(1.6rem,2.4vw,2.2rem);margin:20px 0 10px">O escríbenos directo</h2>
-      <div class="ways" id="ways"></div>
+<section class="blk cto">
+  <div class="wrap">
+    <div class="cto-grid">
+      <form id="form" novalidate>
+        <h2 style="font-size:clamp(1.6rem,2.4vw,2.2rem);margin-bottom:28px">Solicita tu propuesta</h2>
+        <div class="row">
+          <div class="f"><label for="f-n">Nombre</label><input id="f-n" name="n" autocomplete="name" required><span class="err"></span></div>
+          <div class="f"><label for="f-c">Condominio</label><input id="f-c" name="c" required><span class="err"></span></div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="f-ci">Ciudad</label><select id="f-ci" name="ci"><option>Mérida</option><option>Cancún</option><option>Playa del Carmen</option><option>Tulum</option><option>Otra</option></select><span class="err"></span></div>
+          <div class="f"><label for="f-r">Soy</label><select id="f-r" name="r"><option>Miembro del comité de vigilancia</option><option>Condómino</option><option>Desarrollador</option><option>Otro</option></select><span class="err"></span></div>
+        </div>
+        <div class="f"><label for="f-m">¿En qué podemos ayudarte?</label><textarea id="f-m" name="m"></textarea><span class="err"></span></div>
+        <button class="btn btn-olivo" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Enviar por WhatsApp</button>
+        <a id="form-wa" href="#" target="_blank" rel="noopener" hidden></a>
+        <p class="nota">Tu mensaje se abre en WhatsApp, listo para enviarse a nuestro equipo.</p>
+      </form>
+      <div>
+        <div class="directo">
+          <a class="js-wa" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp<small>999 394 4671</small></span></a>
+          <a href="tel:+529993944671"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span>Llámanos<small>999 394 4671</small></span></a>
+          <a href="mailto:alpha.adm.servicios@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span>Correo<small>alpha.adm.servicios@gmail.com</small></span></a>
+          <a href="https://www.instagram.com/administracionalpha" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>Instagram<small>Síguenos para ver nuestro trabajo diario</small></span></a>
+        </div>
+        <div class="ofis">
+          <div class="ofi"><iframe title="Mapa de la oficina en Mérida" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3723.4279003698925!2d-89.53610704940179!3d21.055565248197112!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f56795c61f8650f%3A0x73e1796c5b618c32!2sAlpha%20Administraci%C3%B3n!5e0!3m2!1ses-419!2smx!4v1764942961046!5m2!1ses-419!2smx"></iframe>
+            <div><h3>Mérida</h3><p>Plaza Fora, Calle 22 Esq. Calle 61, Locales 14 y 15, Conkal, Yuc.</p><a href="https://maps.app.goo.gl/Q2FQ5BxTMSnTLVJ37" target="_blank" rel="noopener">Cómo llegar</a></div></div>
+          <div class="ofi"><iframe title="Mapa de la oficina en Playa del Carmen" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7466.748633279366!2d-87.086847!3d20.654345!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f4e42e8db2f2511%3A0x3502b7747e316311!2s77723%20Playa%20del%20Carmen%2C%20Q.R.!5e0!3m2!1ses-419!2smx!4v1764949228400!5m2!1ses-419!2smx"></iframe>
+            <div><h3>Playa del Carmen</h3><p>Fracc. Punta Estrella, Calle Punta Umbria, Lt 8 Mz 49, Solidaridad, Q. Roo.</p><a href="https://maps.app.goo.gl/oisTd9qRo11ELGG1A" target="_blank" rel="noopener">Cómo llegar</a></div></div>
+        </div>
+      </div>
     </div>
-  </div></section>
-
-  <section class="section"><div class="container">
-    <div class="head head--solo"><h2 class="title">Nuestras oficinas</h2></div>
-    <div class="map" data-reveal><div class="map__b" id="mapb"></div><iframe title="Mapa de la oficina" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-  </div></section>
-</main>
-
-<div data-site-footer></div>
-
-<script src="js/data.js?v=3"></script>
-<script>
-AL.fillers = [function () {
-  const C = AL.CONTACT, way = (h, i, b, s) => '<a href="' + h + '"' + (h.startsWith('http') ? ' target="_blank" rel="noopener"' : '') + '>' + AL.icon(i) + '<span>' + b + '<small>' + s + '</small></span></a>';
-  document.querySelector('#ways').innerHTML = way(AL.wa(), 'whatsapp', 'WhatsApp', C.phone) + way(C.phoneHref, 'phone', 'Llámanos', C.phone) + way('mailto:' + C.email, 'mail', 'Correo', C.email) + way(C.instagram, 'instagram', 'Instagram', C.igHandle) + way(C.facebook, 'facebook', 'Facebook', 'Alpha Administración');
-  const m = document.querySelector('#mapb'), fr = document.querySelector('.map iframe');
-  m.innerHTML = AL.OFICINAS.map(o => '<button type="button"><b>' + o.n + '</b><span>' + o.dir + '</span></button>').join('') + '<a class="btn btn--lima" target="_blank" rel="noopener">' + AL.icon('pin') + ' Cómo llegar</a>';
-  const bs = [...m.querySelectorAll('button')], go = (i) => { bs.forEach((b, j) => b.setAttribute('aria-pressed', i === j)); fr.src = AL.OFICINAS[i].map; m.querySelector('a').href = AL.OFICINAS[i].link; };
-  bs.forEach((b, i) => { b.onclick = () => go(i); }); go(0);
-}];
-</script>
-<script src="js/main.js?v=3"></script>
+  </div>
+</section></main>
+<footer>
+  <div class="wrap">
+    <div><img src="assets/marca/logo-blanco.png" alt="Alpha Administración" width="473" height="200" loading="lazy">
+      <p>Administración profesional de condominios. Orden, seguridad y control con procesos estructurados y supervisión constante.</p>
+      <p style="display:flex;gap:14px;align-items:center;margin-top:18px"><img src="assets/marca/cert-2.png" alt="REPSE" style="height:36px;margin:0"><img src="assets/marca/cert-1.png" alt="CANACO SERVYTUR" style="height:36px;margin:0"></p></div>
+    <div><h4>Sitio</h4><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="servicios.html">Servicios</a><a href="condominios.html">Condominios</a><a href="contacto.html">Contacto</a></div>
+    <div><h4>Contacto</h4><a href="tel:+529993944671">999 394 4671</a><a href="mailto:alpha.adm.servicios@gmail.com">alpha.adm.servicios@gmail.com</a><a href="https://www.instagram.com/administracionalpha" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61558817031350" target="_blank" rel="noopener">Facebook</a></div>
+    <div class="legal"><span>© <span id="y">2026</span> Alpha Administración. Mérida, Cancún, Playa del Carmen y Tulum.</span><span>Desarrollado por SILEON</span></div>
+  </div>
+</footer>
+<a class="wa-flot js-wa" href="#" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+<script src="js/condominios.js?v=4"></script>
+<script src="js/alpha.js?v=4"></script>
+<script src="js/extras.js?v=4"></script>
 </body>
 </html>

@@ -3,66 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Condominios · Alpha Administración</title>
-<meta name="description" content="Los condominios que administramos en Playa del Carmen, Mérida, Tulum y Cancún.">
-<meta name="theme-color" content="#0A1B03">
-<meta property="og:title" content="Condominios · Alpha Administración">
-<meta property="og:description" content="Los condominios que administramos en Playa del Carmen, Mérida, Tulum y Cancún.">
+<title>Condominios | Alpha Administración</title>
+<meta name="claude:search" content="Sitio web de Alpha Administración, empresa de administración profesional de condominios en Mérida, Cancún, Playa del Carmen y Tulum. Varias páginas: inicio, nosotros, servicios, condominios por ciudad con galerías y contacto. Diseño oscuro con fotografía y chevrones verde olivo.">
+<meta name="description" content="Directorio de los condominios que administra Alpha en Mérida, Cancún, Playa del Carmen y Tulum.">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/marca/icono.png">
+<meta property="og:title" content="Condominios | Alpha Administración">
+<meta property="og:description" content="Directorio de los condominios que administra Alpha en Mérida, Cancún, Playa del Carmen y Tulum.">
+<meta property="og:image" content="assets/condominios/mistiq-gardens-1.webp">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin-wdth-normal.woff2" crossorigin>
-<link rel="stylesheet" href="css/alpha.css?v=3">
+<link rel="preload" as="image" href="assets/condominios/mistiq-gardens-1.webp">
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(assets/fonts/archivo-latin-wdth-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(assets/fonts/archivo-latin-ext-wdth-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+</style>
+<link rel="stylesheet" href="css/alpha.css?v=4">
+<link rel="stylesheet" href="css/extras.css?v=4">
 </head>
-<body data-page="condominios">
-<div data-site-header></div>
-
+<body>
+<div class="progreso" aria-hidden="true"></div>
+<div class="cortina" aria-hidden="true"><i></i><i></i><svg viewBox="0 0 240 300"><polygon points="0,52 120,0 240,52 240,78 120,26 0,78"/><polygon points="0,122 120,70 240,122 240,148 120,96 0,148"/><polygon points="0,192 120,140 240,192 240,218 120,166 0,218"/></svg></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Alpha Administración, inicio"><img src="assets/marca/logo-color.png" alt="Alpha Administración" width="473" height="200"></a>
+    <nav id="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="condominios.html">Condominios</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <a class="btn btn-olivo js-wa" href="#" data-msg="Hola Alpha Administración, quiero una propuesta de administración para mi condominio.">Solicitar propuesta</a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
 <main>
-  <section data-sub="assets/condominios/mistiq-gardens-2.webp" data-alt="Vista aérea de Mistiq Gardens, Tulum"><h1>Quienes nos dan su confianza</h1><p class="lead">Nuestra presencia se extiende a las vibrantes localidades de Playa del Carmen, Cancún, Tulum y Mérida. Selecciona cualquier condominio para ver sus áreas comunes.</p></section>
+<section class="phero">
+  <div class="media"><div class="hero-foto" style="background-image:url('assets/condominios/mistiq-gardens-1.webp')" role="img" aria-label="Acceso de Mistiq Gardens, Tulum"></div><i class="diag d1"></i><i class="diag d2"></i></div>
+  <div class="wrap">
+    <h1><span class="l"><span>Más de 40 desarrollos confían en nosotros.</span></span></h1>
+    <p class="lead fade d1">Explora por ciudad o busca tu condominio. Selecciona cualquiera para ver sus áreas comunes.</p>
+    
+  </div>
+</section>
 
-  <div class="barra"><div class="container">
-    <nav class="chips" aria-label="Ir a la ciudad" id="chips"></nav>
-    <label class="buscar"><span class="sr">Buscar condominio</span><i data-icon="search"></i><input type="search" id="q" placeholder="Busca tu condominio" autocomplete="off"></label>
-  </div></div>
+<div class="barra">
+  <div class="wrap">
+    <nav class="chips" aria-label="Ir a la ciudad"><a class="chip" href="#merida">Mérida<small></small></a><a class="chip" href="#cancun">Cancún<small></small></a><a class="chip" href="#playa">Playa del Carmen<small></small></a><a class="chip" href="#tulum">Tulum<small></small></a></nav>
+    <label class="buscar"><span class="sr">Buscar condominio</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="q" placeholder="Busca tu condominio" autocomplete="off">
+    </label>
+  </div>
+</div>
+<div id="directorio" aria-live="polite">
+<section class="sede" id="merida">
+  <div class="sede-head"><img src="assets/fotos/ciudad-merida.webp" alt="" loading="lazy"><div class="wrap"><h2>Mérida</h2><p><span data-cuenta="merida"></span> · Oficina: <b>Plaza Fora, Calle 22 Esq. Calle 61, Locales 14 y 15, Conkal, Yuc.</b></p></div></div>
+  <div class="wrap"><div class="cgrid"></div></div>
+</section><section class="sede" id="cancun">
+  <div class="sede-head"><img src="assets/fotos/ciudad-cancun.webp" alt="" loading="lazy"><div class="wrap"><h2>Cancún</h2><p><span data-cuenta="cancun"></span></p></div></div>
+  <div class="wrap"><div class="cgrid"></div></div>
+</section><section class="sede" id="playa">
+  <div class="sede-head"><img src="assets/fotos/ciudad-playa.webp" alt="" loading="lazy"><div class="wrap"><h2>Playa del Carmen</h2><p><span data-cuenta="playa"></span> · Oficina: <b>Fracc. Punta Estrella, Calle Punta Umbria, Lt 8 Mz 49, Solidaridad, Q. Roo.</b></p></div></div>
+  <div class="wrap"><div class="cgrid"></div></div>
+</section><section class="sede" id="tulum">
+  <div class="sede-head"><img src="assets/fotos/ciudad-tulum.webp" alt="" loading="lazy"><div class="wrap"><h2>Tulum</h2><p><span data-cuenta="tulum"></span></p></div></div>
+  <div class="wrap"><div class="cgrid"></div></div>
+</section>
+  <div class="wrap" id="vacio" hidden style="padding:72px var(--gutter)"><div class="vacio"><p>No encontramos ese condominio en nuestro directorio. Escríbenos y te confirmamos si lo administramos.</p><a class="btn btn-olivo js-wa" href="#" data-msg="Hola Alpha Administración, quiero saber si administran mi condominio.">Preguntar por WhatsApp</a></div></div>
+</div>
+<dialog class="visor" id="visor" aria-labelledby="v-n">
+  <div class="visor-top"><img id="v-logo" alt=""><div><h3 id="v-n"></h3><small id="v-c"></small></div><button class="x" id="v-x" aria-label="Cerrar">&times;</button></div>
+  <div class="visor-img">
+    <img id="v-img" alt="">
+    <button class="nav-v prev" id="v-prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg></button>
+    <button class="nav-v next" id="v-next" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+  <div class="visor-pie"><span id="v-cnt"></span><a class="js-wa" id="v-wa" href="#">Vivo aquí y quiero contactar a la administración</a></div>
+</dialog>
 
-  <div id="directorio" aria-live="polite"></div>
-  <div class="container" id="vacio" hidden><div class="vacio"><p>No encontramos ese condominio en nuestro directorio. Escríbenos y te confirmamos si lo administramos.</p><a class="btn" data-wa="Hola Alpha Administración, quiero saber si administran mi condominio."><i data-icon="whatsapp"></i> Preguntar por WhatsApp</a></div></div>
-
-  <section class="section cierre"><div class="container">
-    <div><h2 class="title">Tu comunidad, nuestra prioridad</h2><p data-reveal>Cuéntanos de tu condominio y nos comunicaremos contigo.</p></div>
-    <div class="actions" data-reveal><a class="btn" href="contacto.html">Solicita información <span class="flecha"><i data-icon="arrow"></i></span></a><a class="btn btn--line" data-wa><i data-icon="whatsapp"></i> WhatsApp</a></div>
-  </div></section>
+<section class="blk cierre">
+  <div class="wrap">
+    <div><h2 class="rv">Hablemos de tu condominio.</h2><p class="rv">Cuéntanos de tu desarrollo y te preparamos una propuesta de administración a la medida.</p></div>
+    <div class="ctas rv"><a class="btn btn-olivo js-wa" href="#" data-msg="Hola Alpha Administración, quiero una propuesta de administración para mi condominio."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Solicitar propuesta</a><a class="btn btn-linea" href="contacto.html">Ir a contacto</a></div>
+  </div>
+</section>
 </main>
-
-<div data-site-footer></div>
-
-<script src="js/data.js?v=3"></script>
-<script src="js/condominios.js?v=3"></script>
-<script>
-AL.fillers = [function () {
-  const keys = Object.keys(AL.CIUDADES), FOTO = { playa: 'ciudad-playa', merida: 'ciudad-merida', tulum: 'ciudad-tulum', cancun: 'ciudad-cancun' };
-  const of = (k) => AL.CONDOS.filter(c => c[2] === k), n = (l) => l.length + (l.length === 1 ? ' condominio' : ' condominios');
-  const ofi = (k) => { const o = AL.OFICINAS.find(x => x.n === AL.CIUDADES[k].n); return o ? ' · Oficina: <b>' + o.dir + '</b>' : ''; };
-  document.querySelector('#chips').innerHTML = keys.map(k => '<a class="chip" href="#' + k + '" data-k="' + k + '">' + AL.CIUDADES[k].n + '<small>' + of(k).length + '</small></a>').join('');
-  document.querySelector('#directorio').innerHTML = keys.map(k => '<section class="sede" id="' + k + '"><div class="sede-head"><img src="assets/sitio/' + FOTO[k] + '.webp" alt="" loading="lazy"><div class="container"><h2>' + AL.CIUDADES[k].n + '</h2><p><span data-cuenta>' + n(of(k)) + '</span>' + ofi(k) + '</p></div></div><div class="container"><div class="cgrid">' + of(k).map(AL.card).join('') + '</div></div></section>').join('');
-}];
-</script>
-<script src="js/main.js?v=3"></script>
-<script>
-(function () {
-  const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const q = document.querySelector('#q'), sedes = [...document.querySelectorAll('.sede')], chips = [...document.querySelectorAll('.chip')], vacio = document.querySelector('#vacio');
-  // Buscar: oculta tarjetas y ciudades sin resultados
-  q.addEventListener('input', () => {
-    const t = plain(q.value.trim()); let total = 0;
-    sedes.forEach(s => { let k = 0; s.querySelectorAll('.condo').forEach(c => { const ok = plain(c.querySelector('b').textContent).includes(t); c.hidden = !ok; k += ok; }); s.hidden = !k; total += k; });
-    vacio.hidden = total > 0;
-  });
-  // Ciudad visible = chip marcado (ninguno mientras se está arriba de la primera ciudad)
-  let tk = false; const mark = () => { tk = false; const y = innerHeight * .4; let on = ''; sedes.forEach(s => { if (!s.hidden && s.getBoundingClientRect().top < y) on = s.id; }); chips.forEach(c => c.classList.toggle('is-on', c.dataset.k === on)); };
-  addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(mark); } }, { passive: true }); mark();
-  // #condominio abre su galería; #ciudad baja a su sección
-  const h = () => { const id = decodeURIComponent(location.hash.slice(1)); if (!id || AL.isOpen()) return; if (AL.CONDOS.some(c => c[0] === id)) { const b = document.querySelector('[data-condo="' + id + '"]'); b && b.scrollIntoView({ block: 'center' }); AL.openCondo(id); } };
-  h(); addEventListener('hashchange', h);
-})();
-</script>
+<footer>
+  <div class="wrap">
+    <div><img src="assets/marca/logo-blanco.png" alt="Alpha Administración" width="473" height="200" loading="lazy">
+      <p>Administración profesional de condominios. Orden, seguridad y control con procesos estructurados y supervisión constante.</p>
+      <p style="display:flex;gap:14px;align-items:center;margin-top:18px"><img src="assets/marca/cert-2.png" alt="REPSE" style="height:36px;margin:0"><img src="assets/marca/cert-1.png" alt="CANACO SERVYTUR" style="height:36px;margin:0"></p></div>
+    <div><h4>Sitio</h4><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="servicios.html">Servicios</a><a href="condominios.html">Condominios</a><a href="contacto.html">Contacto</a></div>
+    <div><h4>Contacto</h4><a href="tel:+529993944671">999 394 4671</a><a href="mailto:alpha.adm.servicios@gmail.com">alpha.adm.servicios@gmail.com</a><a href="https://www.instagram.com/administracionalpha" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61558817031350" target="_blank" rel="noopener">Facebook</a></div>
+    <div class="legal"><span>© <span id="y">2026</span> Alpha Administración. Mérida, Cancún, Playa del Carmen y Tulum.</span><span>Desarrollado por SILEON</span></div>
+  </div>
+</footer>
+<a class="wa-flot js-wa" href="#" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+<script src="js/condominios.js?v=4"></script>
+<script src="js/alpha.js?v=4"></script>
+<script src="js/extras.js?v=4"></script>
 </body>
 </html>

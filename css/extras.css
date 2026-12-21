@@ -1,0 +1,147 @@
+/* Piezas nuestras que el jefe aprobó en el video, montadas sobre su sitio.
+   Usan sus variables (--noche, --lima, --olivo, --linea, --niebla, --ease). Todo lleva prefijo x- para no chocar con alpha.css. */
+.x-round{width:50px;height:50px;border-radius:50%;border:1.5px solid currentColor;background:transparent;display:grid;place-items:center;color:inherit;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.x-round:hover{background:var(--noche);border-color:var(--noche);color:var(--lima)}
+.x-round svg{width:20px;height:20px}
+.x-osc{background:var(--noche);color:rgba(255,255,255,.78)}
+.x-osc h2,.x-osc h3{color:var(--blanco)}
+.x-osc .x-round:hover{background:var(--lima);border-color:var(--lima);color:var(--noche)}
+
+/* a) Áreas comunes: cada panel se abre al pasar/tocar y avanza solo */
+.x-areas{display:flex;gap:8px;height:min(64vh,540px);min-height:420px}
+.x-area{position:relative;flex:1 1 0;min-width:0;padding:0;border:0;overflow:hidden;color:var(--blanco);text-align:left;background:var(--noche);cursor:pointer;transition:flex-grow .9s var(--ease)}
+.x-area.on{flex-grow:6;cursor:default}
+.x-area>img{position:absolute;left:50%;top:0;height:100%;width:max(100%,780px);max-width:none;translate:-50%;object-fit:cover;filter:brightness(.5) saturate(.6);transition:filter .8s,scale 1.6s var(--ease)}
+.x-area:hover>img{filter:brightness(.7) saturate(.8)}
+.x-area.on>img{filter:none;scale:1.05}
+.x-area::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(10,27,3,.92),transparent);opacity:0;transition:opacity .6s}
+.x-area.on::after{opacity:1}
+.x-area__v{position:absolute;z-index:1;left:50%;bottom:28px;writing-mode:vertical-rl;rotate:180deg;translate:-50%;font-weight:680;font-variation-settings:'wdth' 118;font-size:1.1rem;white-space:nowrap;transition:opacity .3s}
+.x-area.on .x-area__v{opacity:0}
+.x-area__t{position:absolute;z-index:2;left:clamp(20px,3vw,40px);bottom:clamp(26px,3vw,40px);width:min(520px,60vw);display:grid;gap:10px;opacity:0;transform:translateY(26px);transition:opacity .2s,transform .2s}
+.x-area.on .x-area__t{opacity:1;transform:none;transition:opacity .6s .35s,transform .6s .35s var(--ease)}
+.x-area__t b{font-variation-settings:'wdth' 125;font-weight:760;font-size:clamp(2rem,4vw,3.4rem);line-height:1;letter-spacing:-.02em}
+.x-area__t b::after{content:"";display:block;width:48px;height:4px;background:var(--lima);margin-top:14px}
+.x-area__t span{font-size:1.05rem}
+.x-area__bar{position:absolute;z-index:2;left:0;bottom:0;width:100%;height:4px;background:var(--lima);transform:scaleX(0);transform-origin:left}
+.x-area.on .x-area__bar{animation:x-fill 4s linear both}
+.x-areas.hold .x-area__bar{animation-play-state:paused!important}
+@keyframes x-fill{to{transform:none}}
+
+/* b) Mapa: se acerca solo a las cuatro ciudades al aparecer */
+.x-mapa{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,60px);align-items:center;min-width:0}
+.x-mapa__s{height:min(66vh,560px);overflow:hidden;background:#E6EBE0;clip-path:polygon(0 6%,50% 0,100% 6%,100% 100%,0 100%)}
+.x-mapa__s svg{width:100%;height:100%}
+.mx path{fill:#FAFBF6;stroke:#C9CDB4;stroke-width:1;vector-effect:non-scaling-stroke}
+.mx--v path{fill:#D9DED2;stroke:#D9DED2}
+.mx--on path{fill:var(--lima);stroke:#fff;stroke-width:1.5}
+.x-mapa__b{display:flex;gap:6px;flex-wrap:wrap}
+.x-mapa__b button{border:1.5px solid var(--linea);background:var(--blanco);border-radius:40px;min-height:40px;padding:0 14px;font-weight:560;font-size:.9rem;cursor:pointer}
+.x-mapa__b button[aria-pressed=true]{background:var(--noche);border-color:var(--noche);color:var(--blanco)}
+.x-c{cursor:pointer;outline:none}
+.x-c text{opacity:0;transition:opacity .4s;font:650 22px 'Archivo',sans-serif;fill:var(--noche)}
+.near .x-c text{opacity:1}
+.x-mapa__s:not(.near) .x-c{pointer-events:none}
+.x-c .hit{fill:transparent}
+.x-c .dot{fill:var(--noche);stroke:#fff;stroke-width:3;transition:.3s}
+.x-c .pul{fill:#8AC000;opacity:0;transform-box:fill-box;transform-origin:center}
+.x-c.on .pul{animation:x-ring 1.6s infinite}
+@keyframes x-ring{from{opacity:.6;transform:scale(1)}to{opacity:0;transform:scale(3.6)}}
+.x-c.on .dot{fill:#8AC000;r:12px}
+.x-c.on text{font-weight:800}
+.x-mapa__i{margin-top:26px;min-height:250px}
+.x-mapa__i>*{animation:x-sube .5s var(--ease) both}
+@keyframes x-sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.x-mapa__f{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:center}
+.x-mapa__f img{width:110px;height:140px;object-fit:cover;clip-path:polygon(0 12%,50% 0,100% 12%,100% 100%,0 100%)}
+.x-mapa__f strong{display:block;font-variation-settings:'wdth' 125;font-weight:760;font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.02;color:var(--noche)}
+.x-mapa__f strong::after{content:"";display:block;width:40px;height:4px;background:var(--lima);margin:12px 0 8px}
+.x-mapa__f span{color:#6f736c;font-weight:560}
+.x-mapa__l{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px}
+.x-mapa__l a{aspect-ratio:1.15;border:1px solid var(--linea);display:grid;place-items:center;background:var(--blanco);transition:border-color .3s,transform .3s}
+.x-mapa__l a:hover{border-color:var(--olivo);transform:translateY(-3px)}
+.x-mapa__l img{width:100%;height:100%;object-fit:contain;padding:5px}
+.x-mapa__l .more{background:var(--noche);color:var(--blanco);font-weight:700;font-size:1.1rem;border-color:var(--noche);text-decoration:none}
+
+/* c) Carrusel de clientes (usa las tarjetas .cc del jefe) */
+.x-split{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.x-split h2{margin:0}
+.x-nav{display:flex;gap:10px;color:var(--noche)}
+.x-car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px max(var(--gutter),calc((100vw - var(--ancho))/2 + var(--gutter))) 14px}
+.x-car::-webkit-scrollbar{display:none}
+.x-car>.cc{flex:none;width:min(260px,62vw);scroll-snap-align:start}
+
+/* d) ¿A qué piso vas? */
+.x-dir{position:relative;display:grid;border-top:1px solid rgba(255,255,255,.18)}
+.x-dir a{display:grid;grid-template-columns:60px minmax(0,1fr) minmax(0,1fr) 34px;gap:22px;align-items:center;padding:20px 8px;border-bottom:1px solid rgba(255,255,255,.18);color:var(--blanco);text-decoration:none;transition:padding .4s var(--ease),background .4s}
+.x-dir .key{width:46px;height:46px;display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.35);border-radius:50%;font-weight:640;font-size:.95rem;transition:.3s}
+.x-dir h3{font-weight:500;font-size:clamp(1.6rem,3.4vw,2.8rem);color:var(--blanco);margin:0;transition:font-weight .2s}
+.x-dir p{color:rgba(255,255,255,.7);max-width:260px;line-height:1.4;margin:0}
+.x-dir svg{width:26px;height:26px;color:var(--lima);transition:transform .3s var(--ease)}
+.x-dir a:hover{padding-left:22px;background:rgba(255,255,255,.04)}
+.x-dir a:hover h3{font-weight:760}
+.x-dir a:hover .key{background:var(--lima);border-color:var(--lima);color:var(--noche)}
+.x-dir a:hover svg{transform:translateX(6px)}
+.x-peek{position:absolute;z-index:3;width:220px;aspect-ratio:4/5;right:60px;top:0;pointer-events:none;opacity:0;scale:.88;background-size:cover;background-position:center;clip-path:polygon(0 8%,50% 0,100% 8%,100% 100%,0 100%);transition:opacity .3s,scale .4s var(--ease),top .5s var(--ease)}
+.x-peek.on{opacity:1;scale:1}
+
+/* e) Misión y visión */
+.x-mv{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--linea)}
+.x-mv article{background:var(--blanco);padding:clamp(28px,4vw,56px);display:grid;gap:16px;align-content:start}
+.x-mv svg{width:60px;height:auto}
+.x-mv polygon{fill:var(--olivo)}
+.x-mv h3{font-size:clamp(1.6rem,2.4vw,2.2rem)}
+.x-mv p{margin:0}
+
+/* f) Camino al éxito con botones */
+.x-cam{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,90px);align-items:center}
+.x-tower{display:flex;flex-direction:column-reverse;gap:8px}
+.x-tower i{height:clamp(34px,5.4vw,58px);background:rgba(255,255,255,.07);transition:background .5s,transform .6s var(--ease);display:grid;grid-template-columns:repeat(8,1fr);gap:8px;padding:10px}
+.x-tower i s{background:rgba(255,255,255,.08);transition:background .5s;transition-delay:calc(var(--j) * 40ms)}
+.x-tower i.on{background:var(--olivo)}
+.x-tower i.on s{background:#EEF3D2}
+.x-tower i.now{transform:translateX(20px);background:var(--lima)}
+.x-tower i.now s{background:var(--noche)}
+.x-tower::before{content:"";order:-1;height:4px;background:var(--olivo-claro);margin-inline:-16px}
+.x-pasos{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 24px}
+.x-pasos button{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:none;color:var(--blanco);font-weight:640;cursor:pointer;transition:.25s}
+.x-pasos button:hover{border-color:var(--lima)}
+.x-pasos button[aria-current]{background:var(--lima);border-color:var(--lima);color:var(--noche)}
+.x-cam__txt{min-height:9.5em;font-variation-settings:'wdth' 112;font-size:clamp(1.2rem,2vw,1.6rem);line-height:1.4;color:var(--blanco);animation:x-sube .5s var(--ease) both;max-width:none}
+.x-cam__nav{display:flex;gap:10px;color:var(--blanco)}
+
+/* h) ¿Por qué elegirnos? */
+.x-por .cifra-sola strong{display:block;font-variation-settings:'wdth' 125;font-weight:760;font-size:clamp(2.4rem,4.2vw,3.6rem);line-height:1;color:var(--noche);letter-spacing:-.02em}
+.x-por .cifra-sola span{display:block;margin-top:8px;color:#6f736c}
+
+@media (max-width:1000px){
+  .x-mapa,.x-cam,.x-mv{grid-template-columns:1fr}
+  .x-mapa__s{height:min(50vh,440px)}
+}
+@media (max-width:820px){
+  .x-mapa{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+  .x-mapa__t{display:contents}
+  .x-mapa__s{order:1;height:38svh}
+  .x-mapa__b{order:2}
+  .x-mapa__i{order:3;margin:0;min-height:200px}
+  .x-c text{display:none}
+  .x-c .dot{r:18px}
+  .x-mapa__f{grid-template-columns:76px 1fr;gap:16px}
+  .x-mapa__f img{width:76px;height:96px}
+  .x-areas{flex-direction:column;height:660px}
+  .x-area.on{flex-grow:5}
+  .x-area>img{width:100%}
+  .x-area__v{writing-mode:horizontal-tb;rotate:none;translate:0 50%;left:20px;bottom:50%}
+  .x-area__t{width:auto;right:20px}
+  .x-dir a{grid-template-columns:44px minmax(0,1fr) 24px;gap:12px}
+  .x-dir h3{font-size:clamp(1.35rem,7.4vw,1.9rem)}
+  .x-dir p,.x-peek{display:none}
+}
+@media (max-width:560px){
+  .x-tower i{height:30px;padding:6px;gap:5px}
+  .x-tower i.now{transform:translateX(10px)}
+}
+@media (prefers-reduced-motion:reduce){.x-area.on .x-area__bar{animation:none}}
+html,body{overflow-x:clip}
+/* Ajuste a su CSS: en 320 px el "+3,200" no cabía en dos columnas */
+@media (max-width:380px){.cifra{padding:30px 12px 28px}.cifra:first-child,.cifra:nth-child(3){padding-left:0}.cifra strong{font-size:2.05rem}}

@@ -3,127 +3,217 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alpha Administración · Administración inteligente de condominios</title>
-<meta name="description" content="Con una trayectoria de 10 años en el sureste de México y más de 40 desarrollos. Playa del Carmen, Cancún, Tulum y Mérida.">
-<meta name="theme-color" content="#0A1B03">
-<meta property="og:title" content="Alpha Administración · Administración inteligente de condominios">
-<meta property="og:description" content="Con una trayectoria de 10 años en el sureste de México y más de 40 desarrollos. Playa del Carmen, Cancún, Tulum y Mérida.">
-<meta property="og:image" content="assets/condominios/mistiq-gardens-2.webp">
+<title>Alpha Administración | Administración profesional de condominios</title>
+<meta name="claude:search" content="Sitio web de Alpha Administración, empresa de administración profesional de condominios en Mérida, Cancún, Playa del Carmen y Tulum. Varias páginas: inicio, nosotros, servicios, condominios por ciudad con galerías y contacto. Diseño oscuro con fotografía y chevrones verde olivo.">
+<meta name="description" content="Administramos la operación, las finanzas, lo legal y la vida en comunidad de más de 40 condominios en Mérida, Cancún, Playa del Carmen y Tulum. Certificaciones REPSE y CANACO SERVYTUR.">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/marca/icono.png">
+<meta property="og:title" content="Alpha Administración | Administración profesional de condominios">
+<meta property="og:description" content="Administramos la operación, las finanzas, lo legal y la vida en comunidad de más de 40 condominios en Mérida, Cancún, Playa del Carmen y Tulum. Certificaciones REPSE y CANACO SERVYTUR.">
+<meta property="og:image" content="assets/condominios/mistiq-gardens-2.webp">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin-wdth-normal.woff2" crossorigin>
-<link rel="stylesheet" href="css/alpha.css?v=3">
+<link rel="preload" as="image" href="assets/condominios/mistiq-gardens-2.webp">
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(assets/fonts/archivo-latin-wdth-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(assets/fonts/archivo-latin-ext-wdth-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+</style>
+<link rel="stylesheet" href="css/alpha.css?v=4">
+<link rel="stylesheet" href="css/extras.css?v=4">
 </head>
-<body data-page="inicio">
-<div data-site-header></div>
-
+<body>
+<div class="progreso" aria-hidden="true"></div>
+<div class="cortina" aria-hidden="true"><i></i><i></i><svg viewBox="0 0 240 300"><polygon points="0,52 120,0 240,52 240,78 120,26 0,78"/><polygon points="0,122 120,70 240,122 240,148 120,96 0,148"/><polygon points="0,192 120,140 240,192 240,218 120,166 0,218"/></svg></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Alpha Administración, inicio"><img src="assets/marca/logo-color.png" alt="Alpha Administración" width="473" height="200"></a>
+    <nav id="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="condominios.html">Condominios</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <a class="btn btn-olivo js-wa" href="#" data-msg="Hola Alpha Administración, quiero una propuesta de administración para mi condominio.">Solicitar propuesta</a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
 <main>
-  <!-- HÉROE: una sola pantalla, foto real de un condominio administrado -->
-  <section class="hero">
-    <div class="media">
-      <div class="media__foto" style="background-image:url('assets/condominios/mistiq-gardens-2.webp')" role="img" aria-label="Vista aérea de Mistiq Gardens, Tulum"></div>
-      <i class="diag diag--1"></i><i class="diag diag--2"></i>
-      <nav class="pila" aria-label="Nuestros servicios" id="pila"></nav>
+<section class="hero" id="inicio">
+  <div class="media">
+    <div class="hero-foto" style="background-image:url('assets/condominios/mistiq-gardens-2.webp')" role="img" aria-label="Vista aérea de Mistiq Gardens, Tulum"></div>
+    <i class="diag d1"></i><i class="diag d2"></i>
+    <div class="pila" aria-label="Nuestras cuatro áreas de servicio">
+      <p class="pila-t fade d2">Cuatro áreas. Una sola empresa.</p>
+      <a class="chev" href="servicios.html#comunidad"><svg viewBox="0 0 240 78" aria-hidden="true"><polygon points="0,52 120,0 240,52 240,78 120,26 0,78"/></svg><b>Comunidad</b></a><a class="chev" href="servicios.html#juridico"><svg viewBox="0 0 240 78" aria-hidden="true"><polygon points="0,52 120,0 240,52 240,78 120,26 0,78"/></svg><b>Jurídico</b></a><a class="chev" href="servicios.html#finanzas"><svg viewBox="0 0 240 78" aria-hidden="true"><polygon points="0,52 120,0 240,52 240,78 120,26 0,78"/></svg><b>Finanzas y contabilidad</b></a><a class="chev" href="servicios.html#operacion"><svg viewBox="0 0 240 78" aria-hidden="true"><polygon points="0,52 120,0 240,52 240,78 120,26 0,78"/></svg><b>Operación y mantenimiento</b></a>
     </div>
-    <div class="container"><div class="hero__copy">
-      <h1>Administración inteligente de condominios</h1>
-      <p class="lead fade d1">Con una trayectoria de <b>10 años</b> en el sureste de México y <b>más de 40 desarrollos</b>, nos enorgullece ofrecer un servicio de primera clase.</p>
-      <div class="actions fade d2"><a class="btn" href="contacto.html">Contáctanos <i data-icon="arrow"></i></a><a class="btn btn--line" href="condominios.html">Conoce nuestros clientes<span class="flecha"><i data-icon="arrow"></i></span></a></div>
-      <a class="certs-mini fade d3" href="servicios.html#certificaciones"><img src="assets/marca/cert-2.png" alt="REPSE" width="355" height="184"><img src="assets/marca/cert-1.png" alt="CANACO SERVYTUR" width="235" height="180"><span>Certificados ante REPSE<br>y CANACO SERVYTUR</span></a>
-    </div></div>
-  </section>
-
-  <!-- LOGOS -->
-  <section class="logos" aria-label="Condominios que nos dan su confianza" id="logos"></section>
-
-  <!-- QUIÉNES -->
-  <section class="section"><div class="container two">
-    <figure class="foto"><img src="assets/condominios/mistiq-gardens-3.webp" alt="Área común de Mistiq Gardens" loading="lazy"></figure>
-    <div class="stack">
-      <p class="kicker" data-reveal>Alpha Administración</p>
-      <h2 class="title">Más de 40 desarrollos nos dan su confianza</h2>
-      <p class="lead" data-reveal>Nos dedicamos a ofrecer el más destacado servicio de administración con valores fundamentales como transparencia, honestidad y una calidad excepcional en la atención al cliente.</p>
-      <a class="link" href="nosotros.html" data-reveal>Conoce más <i data-icon="arrow"></i></a>
+  </div>
+  <div class="wrap">
+    <div>
+      <h1><span class="l"><span>Tu condominio</span></span><span class="l"><span>merece una empresa,</span></span><span class="l"><span>no un voluntario.</span></span></h1>
+      <p class="lead fade d1">Administramos la operación, las finanzas, lo legal y la vida en comunidad de más de 40 desarrollos en Mérida, Cancún, Playa del Carmen y Tulum.</p>
+      <div class="ctas fade d2">
+        <a class="btn btn-olivo js-wa" href="#" data-msg="Hola Alpha Administración, quiero una propuesta de administración para mi condominio."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Solicitar propuesta</a>
+        <a class="btn btn-linea" href="condominios.html">Ver condominios<span class="flecha"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+      <a class="certs fade d3" href="#certificaciones" style="text-decoration:none">
+        <img src="assets/marca/cert-2.png" alt="REPSE" width="355" height="184">
+        <img src="assets/marca/cert-1.png" alt="CANACO SERVYTUR" width="235" height="180">
+        <span>Empresa certificada REPSE<br>y CANACO SERVYTUR</span>
+      </a>
     </div>
-  </div></section>
+  </div>
+</section>
 
-  <section class="cifras" aria-label="Alpha en cifras"><div class="container" data-stagger>
-    <div class="cifra"><strong data-count="10">10</strong><span>años de trayectoria</span></div>
-    <div class="cifra"><strong data-count="40" data-pre="+">+40</strong><span>desarrollos</span></div>
-    <div class="cifra"><strong data-count="3200" data-pre="+">+3,200</strong><span>clientes</span></div>
-    <div class="cifra"><strong data-count="4">4</strong><span>ciudades del sureste</span></div>
-  </div></section>
+<section class="marquee" aria-label="Condominios que administramos">
+  <div class="wrap"><p>Más de 40 desarrollos nos dan su confianza</p><div class="mq"><div class="mq-in" id="mq"></div></div></div>
+</section>
 
-  <!-- MAPA: se acerca solo a las cuatro ciudades al aparecer -->
-  <section class="section"><div class="container mapa">
-    <div class="mapa__t"><h2 class="title">Nuestra presencia en el sureste</h2><div class="mapa__b" role="group" aria-label="Ciudades"></div><div class="mapa__i" aria-live="polite"></div></div>
-    <div class="mapa__s" id="mapa"></div>
-  </div></section>
+<section class="blk" id="diferencia">
+  <div class="wrap dif">
+    <figure class="wipe">
+      <img src="assets/fotos/oficina-6.webp" alt="Muro con las placas de los condominios que administra Alpha" loading="lazy" width="1400" height="934">
+      <figcaption>Cada placa en nuestras oficinas es un condominio que administramos.</figcaption>
+    </figure>
+    <div>
+      <h2 class="rv">No es un vecino administrando. Es una empresa.</h2>
+      <p class="lead rv">Un condominio no se sostiene con buena voluntad. Detrás de cada desarrollo que administramos hay equipos dedicados a cada área, oficinas en Mérida y Playa del Carmen y diez años de experiencia en el sureste.</p>
+      <table class="vs rv">
+        <thead><tr><th scope="col">Administración improvisada</th><th scope="col">Alpha Administración</th></tr></thead>
+        <tbody>
+          <tr><td>Una sola persona resuelve todo</td><td>Equipos especializados por área</td></tr>
+          <tr><td>Cuentas en hojas sueltas</td><td>Conciliaciones bancarias y estados financieros</td></tr>
+          <tr><td>La morosidad se acumula</td><td>Seguimiento puntual a la cobranza, con respaldo legal</td></tr>
+          <tr><td>Asambleas sin asesoría</td><td>Abogados en derecho condominal en cada asamblea</td></tr>
+          <tr><td>Se repara cuando algo falla</td><td>Mantenimiento preventivo y supervisión constante</td></tr>
+          <tr><td>Sin respaldo institucional</td><td>Certificaciones REPSE y CANACO SERVYTUR</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
 
-  <!-- SERVICIOS: lo que incluye la administración -->
-  <section class="section section--niebla"><div class="container">
-    <div class="head"><h2 class="title">Somos más que una empresa administradora</h2><p data-reveal>Un equipo contable, un equipo legal y los contactos necesarios para que tu condominio funcione en orden.</p></div>
-    <div class="sprev" id="sprev" data-stagger></div>
-  </div></section>
+<section class="cifras" aria-label="Alpha en cifras">
+  <div class="wrap">
+    <div class="cifra"><strong data-n="10">10</strong><span>años en el sureste</span></div>
+    <div class="cifra"><strong data-n="40" data-pre="+">+40</strong><span>desarrollos administrados</span></div>
+    <div class="cifra"><strong data-n="3200" data-pre="+">+3,200</strong><span>condóminos atendidos</span></div>
+    <div class="cifra"><strong data-n="4">4</strong><span>ciudades: Mérida, Cancún, Playa del Carmen y Tulum</span></div>
+  </div>
+</section>
 
-  <!-- ÁREAS COMUNES: cada panel se abre al pasar/tocar y avanza solo -->
-  <section class="section section--noche"><div class="container">
-    <div class="head head--solo"><h2 class="title">Las áreas comunes requieren supervisión y mantenimiento constante</h2></div>
-    <div class="areas" data-reveal><button type="button" class="area" aria-expanded="false"><img src="assets/condominios/midtown-3.webp" alt="" loading="lazy"><span class="area__v">Albercas</span><span class="area__t"><b>Albercas</b><span>Cuidar va más allá de limpiar.</span></span><i class="area__bar"></i></button><button type="button" class="area" aria-expanded="false"><img src="assets/condominios/lirium-3.webp" alt="" loading="lazy"><span class="area__v">Jardines</span><span class="area__t"><b>Jardines</b><span>Cada espacio cuenta, cada cuidado suma.</span></span><i class="area__bar"></i></button><button type="button" class="area" aria-expanded="false"><img src="assets/condominios/mistiq-gardens-5.webp" alt="" loading="lazy"><span class="area__v">Terrazas</span><span class="area__t"><b>Terrazas</b><span>Revisar, prevenir y mantener cada espacio funcional.</span></span><i class="area__bar"></i></button><button type="button" class="area" aria-expanded="false"><img src="assets/condominios/midtown-5.webp" alt="" loading="lazy"><span class="area__v">Juegos</span><span class="area__t"><b>Juegos</b><span>Construir una convivencia más consciente.</span></span><i class="area__bar"></i></button><button type="button" class="area" aria-expanded="false"><img src="assets/condominios/palmara-1.webp" alt="" loading="lazy"><span class="area__v">Accesos</span><span class="area__t"><b>Accesos</b><span>¿Qué urge? ¿Qué se puede prevenir?</span></span><i class="area__bar"></i></button><button type="button" class="area" aria-expanded="false"><img src="assets/condominios/la-rejoyada-8.webp" alt="" loading="lazy"><span class="area__v">Canchas</span><span class="area__t"><b>Canchas</b><span>Tu comunidad, nuestra prioridad.</span></span><i class="area__bar"></i></button></div>
-  </div></section>
+<section class="blk cert" id="certificaciones">
+  <div class="wrap">
+    <div class="blk-head">
+      <h2 class="rv">Respaldo que se puede comprobar.</h2>
+      <p class="rv">Contratar a Alpha es contratar a una empresa formal, registrada y reconocida. Nuestras certificaciones protegen a tu asociación y a tu patrimonio.</p>
+    </div>
+    <div class="cert-grid">
+      <article class="cert-c rv">
+        <div class="logo-cert"><img src="assets/marca/cert-2.png" alt="REPSE" width="355" height="184"></div>
+        <h3>Certificación REPSE</h3>
+        <div>
+          <p>Registro de Prestadores de Servicios Especializados u Obras Especializadas, ante la Secretaría del Trabajo y Previsión Social.</p>
+          <ul>
+            <li>Cumplimos con nuestras obligaciones laborales y de seguridad social</li>
+            <li>Tu asociación contrata servicios especializados conforme a la ley</li>
+            <li>Facturación en regla para la contabilidad del condominio</li>
+          </ul>
+        </div>
+      </article>
+      <article class="cert-c rv">
+        <div class="logo-cert"><img src="assets/marca/cert-1.png" alt="CANACO SERVYTUR" width="235" height="180"></div>
+        <h3>Certificación CANACO SERVYTUR</h3>
+        <div>
+          <p>Respaldo de la Cámara Nacional de Comercio, Servicios y Turismo, que agrupa a las empresas formales del sector.</p>
+          <ul>
+            <li>Empresa legalmente constituida y reconocida</li>
+            <li>Compromiso con prácticas comerciales éticas</li>
+            <li>Respaldo institucional del sector empresarial</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-  <!-- CLIENTES -->
-  <section class="section" data-car style="overflow:hidden">
-    <div class="container split"><h2 class="title">Conoce nuestros clientes</h2><div class="car__nav"><button class="round" data-l aria-label="Anterior"><i data-icon="left"></i></button><button class="round" data-r aria-label="Siguiente"><i data-icon="arrow"></i></button></div></div>
-    <div class="car__t" id="car"></div>
-    <div class="container" style="margin-top:28px"><a class="btn" href="condominios.html">Ver todos los condominios <span class="flecha"><i data-icon="arrow"></i></span></a></div>
-  </section>
+<section class="blk serv">
+  <div class="wrap">
+    <div class="blk-head">
+      <h2 class="rv">Todo lo que implica administrar un condominio, en un solo lugar.</h2>
+      <p class="rv">Tú vives tu condominio; nosotros nos encargamos de que funcione.</p>
+    </div>
+    <div class="sprev"><a class="scard rv" href="servicios.html#operacion"><figure><img src="assets/condominios/la-rejoyada-3.webp" alt="Alberca y jardines de La Rejoyada" loading="lazy"></figure><div><h3>Operación y mantenimiento</h3><p>Las áreas comunes requieren supervisión y mantenimiento constante.</p><span>Ver el servicio</span></div></a><a class="scard rv" href="servicios.html#finanzas"><figure><img src="assets/fotos/contable.webp" alt="Equipo contable revisando estados financieros" loading="lazy"></figure><div><h3>Finanzas y contabilidad</h3><p>Transparencia en la gestión financiera del condominio, desde el gasto más pequeño hasta la erogación más compleja.</p><span>Ver el servicio</span></div></a><a class="scard rv" href="servicios.html#juridico"><figure><img src="assets/fotos/legal.webp" alt="Asesoría legal a condóminos" loading="lazy"></figure><div><h3>Jurídico</h3><p>Abogados especializados en derecho condominal e inmobiliario, al servicio del comité de vigilancia, los condóminos y la asociación civil..</p><span>Ver el servicio</span></div></a><a class="scard rv" href="servicios.html#comunidad"><figure><img src="assets/condominios/mistiq-gardens-5.webp" alt="Terraza común de Mistiq Gardens" loading="lazy"></figure><div><h3>Comunidad y convivencia</h3><p>Un condominio bien administrado también se nota en cómo se vive.</p><span>Ver el servicio</span></div></a></div>
+  </div>
+</section>
 
-  <!-- TESTIMONIOS: se llenan en js/data.js -->
-  <section class="section section--olivo marca tst" id="testimonios" hidden><div class="container"><div class="head head--solo"><h2 class="title">Lo que dicen quienes viven aquí</h2></div><div class="tst__w"></div></div></section>
+<!-- ➕ a) Áreas comunes -->
+<section class="blk x-osc" id="areas-comunes">
+  <div class="wrap">
+    <div class="blk-head"><h2 class="rv">Las áreas comunes requieren supervisión y mantenimiento constante.</h2><p class="rv">Toca o pasa el cursor por cada área.</p></div>
+    <div class="x-areas rv"><button type="button" class="x-area" aria-expanded="false"><img src="assets/condominios/midtown-3.webp" alt="" loading="lazy"><span class="x-area__v">Albercas</span><span class="x-area__t"><b>Albercas</b><span>Cuidar va más allá de limpiar.</span></span><i class="x-area__bar"></i></button><button type="button" class="x-area" aria-expanded="false"><img src="assets/condominios/lirium-3.webp" alt="" loading="lazy"><span class="x-area__v">Jardines</span><span class="x-area__t"><b>Jardines</b><span>Cada espacio cuenta, cada cuidado suma.</span></span><i class="x-area__bar"></i></button><button type="button" class="x-area" aria-expanded="false"><img src="assets/condominios/mistiq-gardens-5.webp" alt="" loading="lazy"><span class="x-area__v">Terrazas</span><span class="x-area__t"><b>Terrazas</b><span>Revisar, prevenir y mantener cada espacio funcional.</span></span><i class="x-area__bar"></i></button><button type="button" class="x-area" aria-expanded="false"><img src="assets/condominios/midtown-5.webp" alt="" loading="lazy"><span class="x-area__v">Juegos</span><span class="x-area__t"><b>Juegos</b><span>Construir una convivencia más consciente.</span></span><i class="x-area__bar"></i></button><button type="button" class="x-area" aria-expanded="false"><img src="assets/condominios/palmara-1.webp" alt="" loading="lazy"><span class="x-area__v">Accesos</span><span class="x-area__t"><b>Accesos</b><span>¿Qué urge? ¿Qué se puede prevenir?</span></span><i class="x-area__bar"></i></button><button type="button" class="x-area" aria-expanded="false"><img src="assets/condominios/la-rejoyada-8.webp" alt="" loading="lazy"><span class="x-area__v">Canchas</span><span class="x-area__t"><b>Canchas</b><span>Tu comunidad, nuestra prioridad.</span></span><i class="x-area__bar"></i></button></div>
+  </div>
+</section>
 
-  <!-- DIRECTORIO -->
-  <section class="section section--noche"><div class="container">
-    <div class="head head--solo"><h2 class="title">¿A qué piso vas?</h2></div>
-    <div class="dir" id="dir"></div>
-  </div></section>
+<section class="blk" id="presencia">
+  <div class="wrap">
+    <div class="blk-head">
+      <h2 class="rv">Presentes en cuatro ciudades del sureste.</h2>
+      <p class="rv">Elige una ciudad para conocer los condominios que administramos ahí.</p>
+    </div>
+    <!-- ➕ b) Mapa en lugar de las cuatro tarjetas de ciudad -->
+    <div class="x-mapa"><div class="x-mapa__t"><div class="x-mapa__b" role="group" aria-label="Ciudades"></div><div class="x-mapa__i" aria-live="polite"></div></div><div class="x-mapa__s" id="mapa"></div></div>
+  </div>
+</section>
 
-  <section class="section cierre"><div class="container">
-    <div><h2 class="title">Únete a nosotros y experimenta la diferencia</h2><p data-reveal>Una administración comprometida con tu satisfacción y tranquilidad. ¡Bienvenido!</p></div>
-    <div class="actions" data-reveal><a class="btn" data-wa><i data-icon="whatsapp"></i> WhatsApp</a><a class="btn btn--line" href="contacto.html">Contáctanos</a></div>
-  </div></section>
+<!-- ➕ c) Carrusel de clientes -->
+<section class="blk" style="overflow:hidden;padding-top:0">
+  <div class="wrap x-split"><h2 class="rv">Conoce nuestros clientes.</h2><div class="x-nav"><button class="x-round" data-l aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="x-round" data-r aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+  <div class="x-car" id="car"></div>
+  <div class="wrap mas" style="justify-content:flex-start"><a class="btn" href="condominios.html">Ver todos los condominios</a></div>
+</section>
+
+<section class="blk testi" id="testimonios" hidden>
+  <div class="wrap"><div class="blk-head"><h2>Lo que dicen los condóminos.</h2></div><div class="testi-grid" id="testi"></div></div>
+</section>
+
+<!-- ➕ d) ¿A qué piso vas? -->
+<section class="blk x-osc">
+  <div class="wrap">
+    <div class="blk-head"><h2 class="rv">¿A qué piso vas?</h2></div>
+    <div class="x-dir"><a href="nosotros.html" data-img="assets/fotos/oficina-7.webp"><span class="key">1</span><h3>Nosotros</h3><p>Quiénes somos, misión, visión y valores</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="servicios.html" data-img="assets/condominios/midtown-3.webp"><span class="key">2</span><h3>Servicios</h3><p>Operación, finanzas, jurídico y comunidad</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="condominios.html" data-img="assets/condominios/mistiq-gardens-1.webp"><span class="key">3</span><h3>Condominios</h3><p>Los desarrollos que administramos, por ciudad</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contacto.html" data-img="assets/stock/contacto-reunion.webp"><span class="key">4</span><h3>Contacto</h3><p>Solicita tu propuesta y visita nuestras oficinas</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="x-peek" aria-hidden="true"></div></div>
+  </div>
+</section>
+
+<section class="blk cierre">
+  <div class="wrap">
+    <div><h2 class="rv">Hablemos de tu condominio.</h2><p class="rv">Cuéntanos de tu desarrollo y te preparamos una propuesta de administración a la medida.</p></div>
+    <div class="ctas rv"><a class="btn btn-olivo js-wa" href="#" data-msg="Hola Alpha Administración, quiero una propuesta de administración para mi condominio."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Solicitar propuesta</a><a class="btn btn-linea" href="contacto.html">Ir a contacto</a></div>
+  </div>
+</section>
+<dialog class="visor" id="visor" aria-labelledby="v-n">
+  <div class="visor-top"><img id="v-logo" alt=""><div><h3 id="v-n"></h3><small id="v-c"></small></div><button class="x" id="v-x" aria-label="Cerrar">&times;</button></div>
+  <div class="visor-img">
+    <img id="v-img" alt="">
+    <button class="nav-v prev" id="v-prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg></button>
+    <button class="nav-v next" id="v-next" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+  <div class="visor-pie"><span id="v-cnt"></span><a class="js-wa" id="v-wa" href="#">Vivo aquí y quiero contactar a la administración</a></div>
+</dialog>
 </main>
-
-<div data-site-footer></div>
-
-<script src="js/data.js?v=3"></script>
-<script src="js/condominios.js?v=3"></script>
-<script src="js/mapa.js?v=3"></script>
-<script>
-AL.fillers = [function () {
-  const keys = Object.keys(AL.CIUDADES), $ = (s) => document.querySelector(s), H = ['contable', 'legal', 'fiscal', 'infraestructura'];
-  // Pila de chevrones: las cuatro áreas de servicio
-  $('#pila').innerHTML = AL.SERVICIOS.map((s, i) => '<a class="chev" href="servicios.html#' + H[i] + '">' + AL.chev(1) + '<b>' + s.n + '</b></a>').join('');
-  // Logos en dos filas
-  const logo = (c) => '<a href="condominios.html#' + c[0] + '" title="' + c[1] + '"><img loading="lazy" src="assets/logos/' + c[0] + '.webp" alt="' + c[1] + '"></a>';
-  const rows = [AL.CONDOS.filter((_, i) => i % 2), AL.CONDOS.filter((_, i) => !(i % 2))];
-  $('#logos').innerHTML = rows.map(r => '<div class="logos__row">' + r.map(logo).join('') + '<span style="display:contents" aria-hidden="true" inert>' + r.map(logo).join('') + '</span></div>').join('');
-  // Servicios
-  $('#sprev').innerHTML = AL.SERVICIOS.map((s, i) => '<a class="scard" href="servicios.html#' + H[i] + '"><figure><img src="' + s.img + '" alt="" loading="lazy"></figure><div>' + AL.icon(s.icon) + '<h3>' + s.n + '</h3><p>' + s.t + '</p><span>Conoce más</span></div></a>').join('');
-  // Carrusel
-  $('#car').innerHTML = ['mistiq-gardens', 'lirium', 'prana', 'midtown', 'menesse', 'la-rejoyada', 'bali-mallorca', 'naab', 'capri', 'palmara'].map((s, i) => AL.card(AL.CONDOS.find(c => c[0] === s), i)).join('');
-  // Mapa
-  const M = AL.MAPA, off = { playa: [18, 7], merida: [0, -24, 'middle'], tulum: [18, 14], cancun: [18, 5] };
-  $('#mapa').innerHTML = '<svg role="group" aria-label="Mapa de México"><g class="mx mx--v">' + M.vec.map(p => '<path d="' + p + '"/>').join('') + '</g><g class="mx">' + M.mx.map(p => '<path d="' + p + '"/>').join('') + '</g><g class="mx mx--on">' + M.on.map(p => '<path d="' + p + '"/>').join('') + '</g>' +
-    keys.map(k => { const c = M.c[k], o = off[k]; return '<g class="mapa__c" tabindex="0" role="button" data-k="' + k + '" aria-label="' + AL.CIUDADES[k].n + '"><circle class="hit" cx="' + c[0] + '" cy="' + c[1] + '" r="30"/><circle class="pul" cx="' + c[0] + '" cy="' + c[1] + '" r="10"/><circle class="dot" cx="' + c[0] + '" cy="' + c[1] + '" r="9"/><text x="' + (c[0] + o[0]) + '" y="' + (c[1] + o[1]) + '" text-anchor="' + (o[2] || 'start') + '">' + AL.CIUDADES[k].n + '</text></g>'; }).join('') + '</svg>';
-  $('.mapa__b').innerHTML = keys.map(k => '<button type="button">' + AL.CIUDADES[k].n + '</button>').join('');
-  // Testimonios
-  const real = AL.TESTIMONIOS.length, tt = real ? AL.TESTIMONIOS : AL.BORRADOR ? ['lirium', 'prana', 'midtown', 'zamora'].map(c => ({ c: c, n: 'Nombre del condómino', t: 'Espacio para un testimonio real.' })) : [];
-  if (tt.length) { $('#testimonios').hidden = false; $('.tst__w').innerHTML = tt.map((t, i) => { const c = AL.CONDOS.find(x => x[0] === t.c) || AL.CONDOS[0]; return '<article class="tc" style="--i:' + i + '"><img src="assets/' + (c[3] ? 'condominios/mini/' : 'logos/') + c[0] + '.webp" alt="" loading="lazy"><div><blockquote></blockquote><p><b></b><span>' + c[1] + (real ? '' : ' · muestra') + '</span></p></div></article>'; }).join('') + '<div class="tst__n"><button class="round" data-l aria-label="Anterior">' + AL.icon('left') + '</button><button class="round" data-r aria-label="Siguiente">' + AL.icon('arrow') + '</button></div>';
-    document.querySelectorAll('.tc').forEach((e, i) => { e.querySelector('blockquote').textContent = tt[i].t; e.querySelector('b').textContent = tt[i].n; }); }
-  // Directorio
-  $('#dir').innerHTML = AL.NAV.map(n => '<a href="' + n.href + '" data-img="' + n.img + '"><span class="key">' + n.piso + '</span><h3>' + n.label + '</h3><p>' + n.desc + '</p>' + AL.icon('arrow') + '</a>').join('') + '<div class="dir__peek" aria-hidden="true"></div>';
-}];
-</script>
-<script src="js/main.js?v=3"></script>
+<footer>
+  <div class="wrap">
+    <div><img src="assets/marca/logo-blanco.png" alt="Alpha Administración" width="473" height="200" loading="lazy">
+      <p>Administración profesional de condominios. Orden, seguridad y control con procesos estructurados y supervisión constante.</p>
+      <p style="display:flex;gap:14px;align-items:center;margin-top:18px"><img src="assets/marca/cert-2.png" alt="REPSE" style="height:36px;margin:0"><img src="assets/marca/cert-1.png" alt="CANACO SERVYTUR" style="height:36px;margin:0"></p></div>
+    <div><h4>Sitio</h4><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="servicios.html">Servicios</a><a href="condominios.html">Condominios</a><a href="contacto.html">Contacto</a></div>
+    <div><h4>Contacto</h4><a href="tel:+529993944671">999 394 4671</a><a href="mailto:alpha.adm.servicios@gmail.com">alpha.adm.servicios@gmail.com</a><a href="https://www.instagram.com/administracionalpha" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61558817031350" target="_blank" rel="noopener">Facebook</a></div>
+    <div class="legal"><span>© <span id="y">2026</span> Alpha Administración. Mérida, Cancún, Playa del Carmen y Tulum.</span><span>Desarrollado por SILEON</span></div>
+  </div>
+</footer>
+<a class="wa-flot js-wa" href="#" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+<script src="js/condominios.js?v=4"></script>
+<script src="js/alpha.js?v=4"></script>
+<script src="js/mapa.js?v=4"></script>
+<script src="js/extras.js?v=4"></script>
 </body>
 </html>
