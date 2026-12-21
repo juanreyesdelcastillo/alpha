@@ -17,12 +17,12 @@ AL.CONDOS = [
   ['bali-mallorca', 'Bali · Mallorca', 'playa', 8],
   ['bali-oporto', 'Bali · Oporto', 'playa', 8],
   ['bali-bari', 'Bali · Bari', 'playa', 8],
-  ['portoalto-mazatlan', 'Portoalto Mazatlán', 'playa', 0],
+  // ['portoalto-mazatlan', 'Portoalto Mazatlán', 'playa', 0],  // ya no lo administran (lista 2026-12-21)
   ['farallon-de-honduras', 'Farallon de Honduras', 'playa', 8],
   ['palmara', 'Palmara', 'playa', 8],
   ['valenia', 'Valenia', 'playa', 0],
-  ['marsella-3', 'Marsella 3', 'playa', 0],
-  ['aukena', 'Aukena', 'playa', 0],
+  // ['marsella-3', 'Marsella 3', 'playa', 0],  // ya no lo administran (lista 2026-12-21)
+  // ['aukena', 'Aukena', 'playa', 0],  // ya no lo administran (lista 2026-12-21)
   ['la-rua', 'La Rúa', 'merida', 7],
   ['senda-norte', 'Senda Norte', 'merida', 7],
   ['zensia', 'Zensia', 'merida', 8],

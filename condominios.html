@@ -1,30 +1,35 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Condominios · Alpha Administración</title>
-<meta name="description" content="Conoce los desarrollos que administramos en Playa del Carmen, Mérida, Tulum y Cancún.">
-<meta name="theme-color" content="#545A2F">
+<meta name="description" content="Los condominios que administramos en Playa del Carmen, Mérida, Tulum y Cancún.">
+<meta name="theme-color" content="#0A1B03">
 <meta property="og:title" content="Condominios · Alpha Administración">
-<meta property="og:description" content="Conoce los desarrollos que administramos en Playa del Carmen, Mérida, Tulum y Cancún.">
+<meta property="og:description" content="Los condominios que administramos en Playa del Carmen, Mérida, Tulum y Cancún.">
 <link rel="icon" href="assets/marca/icono.png">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin-wdth-normal.woff2" crossorigin>
+<link rel="stylesheet" href="css/alpha.css">
 </head>
 <body data-page="condominios">
 <div data-site-header></div>
 
 <main>
-<section data-sub="assets/condominios/mistiq-gardens-2.webp"><h1>Quienes nos dan <b>su confianza</b></h1><p class="lead">Nuestra presencia se extiende a las vibrantes localidades de Playa del Carmen, Cancún, Tulum y Mérida.</p></section>
-  <section class="section"><div class="container">
-    <div class="filter" role="group" aria-label="Filtrar por ciudad"><input type="search" placeholder="Buscar condominio" aria-label="Buscar condominio"></div>
-    <p class="lead" id="cdesc" style="margin-bottom:28px" aria-live="polite"></p>
-    <div class="cgrid" id="cgrid"></div>
+  <section data-sub="assets/condominios/mistiq-gardens-2.webp" data-alt="Vista aérea de Mistiq Gardens, Tulum"><h1>Quienes nos dan su confianza</h1><p class="lead">Nuestra presencia se extiende a las vibrantes localidades de Playa del Carmen, Cancún, Tulum y Mérida. Selecciona cualquier condominio para ver sus áreas comunes.</p></section>
+
+  <div class="barra"><div class="container">
+    <nav class="chips" aria-label="Ir a la ciudad" id="chips"></nav>
+    <label class="buscar"><span class="sr">Buscar condominio</span><i data-icon="search"></i><input type="search" id="q" placeholder="Busca tu condominio" autocomplete="off"></label>
+  </div></div>
+
+  <div id="directorio" aria-live="polite"></div>
+  <div class="container" id="vacio" hidden><div class="vacio"><p>No encontramos ese condominio en nuestro directorio. Escríbenos y te confirmamos si lo administramos.</p><a class="btn" data-wa="Hola Alpha Administración, quiero saber si administran mi condominio."><i data-icon="whatsapp"></i> Preguntar por WhatsApp</a></div></div>
+
+  <section class="section cierre"><div class="container">
+    <div><h2 class="title">Tu comunidad, nuestra prioridad</h2><p data-reveal>Cuéntanos de tu condominio y nos comunicaremos contigo.</p></div>
+    <div class="actions" data-reveal><a class="btn" href="contacto.html">Solicita información <span class="flecha"><i data-icon="arrow"></i></span></a><a class="btn btn--line" data-wa><i data-icon="whatsapp"></i> WhatsApp</a></div>
   </div></section>
-  <section class="section"><div class="container"><div class="cta" data-reveal><i class="floors" data-chev="10" data-fill></i>
-    <h2>Tu comunidad, <b>nuestra prioridad</b></h2><p>Cuéntanos de tu condominio y nos comunicaremos contigo.</p>
-    <div class="actions"><a class="btn" style="--hv:var(--olive-900)" href="contacto.html">Solicita información <i data-icon="arrow"></i></a><a class="btn btn--line" style="--hv:var(--olive-900)" data-wa><i data-icon="whatsapp"></i> WhatsApp</a></div>
-  </div></div></section>
 </main>
 
 <div data-site-footer></div>
@@ -33,20 +38,31 @@
 <script src="js/condominios.js"></script>
 <script>
 AL.fillers = [function () {
-const f = document.querySelector('.filter'), inp = f.querySelector('input'), g = document.querySelector('#cgrid'), d = document.querySelector('#cdesc'), keys = ['todos'].concat(Object.keys(AL.CIUDADES));
-  const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  let city = new URLSearchParams(location.search).get('ciudad'); if (!keys.includes(city)) city = 'todos';
-  f.insertAdjacentHTML('afterbegin', keys.map(k => '<button type="button" data-k="' + k + '">' + (k === 'todos' ? 'Todos' : AL.CIUDADES[k].n) + ' ' + AL.CONDOS.filter(c => k === 'todos' || c[2] === k).length + '</button>').join(''));
-  const draw = () => {
-    f.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === city));
-    const q = plain(inp.value.trim()), l = AL.CONDOS.filter(c => (city === 'todos' || c[2] === city) && plain(c[1]).includes(q));
-    g.innerHTML = l.map(AL.card).join('');
-    d.textContent = !l.length ? 'No encontramos un condominio con ese nombre. Prueba con otra ciudad.' : city === 'todos' ? '' : AL.CIUDADES[city].txt; d.hidden = !d.textContent;
-  };
-  f.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { city = b.dataset.k; draw(); } });
-  inp.addEventListener('input', draw); draw();
+  const keys = Object.keys(AL.CIUDADES), FOTO = { playa: 'ciudad-playa', merida: 'ciudad-merida', tulum: 'ciudad-tulum', cancun: 'ciudad-cancun' };
+  const of = (k) => AL.CONDOS.filter(c => c[2] === k), n = (l) => l.length + (l.length === 1 ? ' condominio' : ' condominios');
+  const ofi = (k) => { const o = AL.OFICINAS.find(x => x.n === AL.CIUDADES[k].n); return o ? ' · Oficina: <b>' + o.dir + '</b>' : ''; };
+  document.querySelector('#chips').innerHTML = keys.map(k => '<a class="chip" href="#' + k + '" data-k="' + k + '">' + AL.CIUDADES[k].n + '<small>' + of(k).length + '</small></a>').join('');
+  document.querySelector('#directorio').innerHTML = keys.map(k => '<section class="sede" id="' + k + '"><div class="sede-head"><img src="assets/sitio/' + FOTO[k] + '.webp" alt="" loading="lazy"><div class="container"><h2>' + AL.CIUDADES[k].n + '</h2><p><span data-cuenta>' + n(of(k)) + '</span>' + ofi(k) + '</p></div></div><div class="container"><div class="cgrid">' + of(k).map(AL.card).join('') + '</div></div></section>').join('');
 }];
 </script>
 <script src="js/main.js"></script>
+<script>
+(function () {
+  const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const q = document.querySelector('#q'), sedes = [...document.querySelectorAll('.sede')], chips = [...document.querySelectorAll('.chip')], vacio = document.querySelector('#vacio');
+  // Buscar: oculta tarjetas y ciudades sin resultados
+  q.addEventListener('input', () => {
+    const t = plain(q.value.trim()); let total = 0;
+    sedes.forEach(s => { let k = 0; s.querySelectorAll('.condo').forEach(c => { const ok = plain(c.querySelector('b').textContent).includes(t); c.hidden = !ok; k += ok; }); s.hidden = !k; total += k; });
+    vacio.hidden = total > 0;
+  });
+  // Ciudad visible = chip marcado (ninguno mientras se está arriba de la primera ciudad)
+  let tk = false; const mark = () => { tk = false; const y = innerHeight * .4; let on = ''; sedes.forEach(s => { if (!s.hidden && s.getBoundingClientRect().top < y) on = s.id; }); chips.forEach(c => c.classList.toggle('is-on', c.dataset.k === on)); };
+  addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(mark); } }, { passive: true }); mark();
+  // #condominio abre su galería; #ciudad baja a su sección
+  const h = () => { const id = decodeURIComponent(location.hash.slice(1)); if (!id || AL.isOpen()) return; if (AL.CONDOS.some(c => c[0] === id)) { const b = document.querySelector('[data-condo="' + id + '"]'); b && b.scrollIntoView({ block: 'center' }); AL.openCondo(id); } };
+  h(); addEventListener('hashchange', h);
+})();
+</script>
 </body>
 </html>

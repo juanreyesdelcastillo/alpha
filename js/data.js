@@ -5,10 +5,9 @@ window.AL = window.AL || {};
 /* Cada subpágina es un "piso" del edificio */
 AL.NAV = [
   { href: 'nosotros.html', key: 'nosotros', label: 'Nosotros', piso: '1', icon: 'users', desc: 'Quiénes somos, misión, visión y valores', img: 'assets/oficinas/oficina-2.webp' },
-  { href: 'servicios.html', key: 'servicios', label: 'Servicios', piso: '2', icon: 'layers', desc: 'Equipo legal, equipo contable y certificaciones', img: 'assets/condominios/mistiq-gardens-3.webp' },
-  { href: 'condominios.html', key: 'condominios', label: 'Condominios', piso: '3', icon: 'building', desc: 'Quienes nos dan su confianza', img: 'assets/condominios/mistiq-gardens-2.webp' },
-  { href: 'comunidad.html', key: 'comunidad', label: 'Comunidad', piso: '4', icon: 'heart', desc: 'Convivencia, cuidado y sugerencias', img: 'assets/condominios/la-rejoyada-3.webp' },
-  { href: 'contacto.html', key: 'contacto', label: 'Contacto', piso: '5', icon: 'phone', desc: 'Solicita información y visita nuestras oficinas', img: 'assets/oficinas/oficina-7.webp' }
+  { href: 'servicios.html', key: 'servicios', label: 'Servicios', piso: '2', icon: 'layers', desc: 'Certificaciones, equipo legal y equipo contable', img: 'assets/condominios/mistiq-gardens-3.webp' },
+  { href: 'condominios.html', key: 'condominios', label: 'Condominios', piso: '3', icon: 'building', desc: 'Quienes nos dan su confianza, por ciudad', img: 'assets/condominios/mistiq-gardens-2.webp' },
+  { href: 'contacto.html', key: 'contacto', label: 'Contacto', piso: '4', icon: 'phone', desc: 'Solicita información y visita nuestras oficinas', img: 'assets/stock/contacto-reunion.webp' }
 ];
 
 AL.CONTACT = {
@@ -42,12 +41,6 @@ AL.SERVICIOS = [
   { n: 'Respaldo fiscal', icon: 'file', t: 'Los contactos necesarios para agilizar cualquier trámite y resolver situaciones de emergencia que se presenten.', tags: ['Municipio', 'SAT', 'CFE', 'Aguakan', 'CAPA'], img: 'assets/oficinas/oficina-2.webp' },
   { n: 'Infraestructura', icon: 'building', t: 'Nuestra experiencia, talento y compromiso para ayudarte, un grupo de expertos y herramientas que garantiza a nuestros clientes un servicio de calidad.', img: 'assets/oficinas/oficina-4.webp' }
 ];
-
-/* Lo que se enciende en el edificio de Inicio */
-AL.INCLUYE = AL.SERVICIOS.concat([
-  { n: 'Certificación CANACO', icon: 'shield', t: 'CANACO SERVYTUR.' },
-  { n: 'Certificación REPSE', icon: 'check', t: 'Registro de Prestadores de Servicios Especializados u Obras Especializadas.' }
-]);
 
 /* PENDIENTE: testimonios REALES del cliente: { t: 'texto', n: 'Nombre', c: 'archivo del condominio, ej. prana' }
    Mientras esté vacío se ven espacios de muestra. Antes de publicar: llenarlo, o poner AL.BORRADOR = false para ocultar la sección. */
