@@ -67,7 +67,7 @@
 .x-split{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
 .x-split h2{margin:0}
 .x-nav{display:flex;gap:10px;color:var(--noche)}
-.x-car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px max(var(--gutter),calc((100vw - var(--ancho))/2 + var(--gutter))) 14px}
+.x-car{scroll-padding-inline:max(var(--gutter),calc((100vw - var(--ancho))/2 + var(--gutter)));display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px max(var(--gutter),calc((100vw - var(--ancho))/2 + var(--gutter))) 14px}
 .x-car::-webkit-scrollbar{display:none}
 .x-car>.cc{flex:none;width:min(260px,62vw);scroll-snap-align:start}
 
@@ -145,3 +145,24 @@
 html,body{overflow-x:clip}
 /* Ajuste a su CSS: en 320 px el "+3,200" no cabía en dos columnas */
 @media (max-width:380px){.cifra{padding:30px 12px 28px}.cifra:first-child,.cifra:nth-child(3){padding-left:0}.cifra strong{font-size:2.05rem}}
+
+/* ===== Celular: que nada se encime ni se amontone (revisión 360 px) ===== */
+@media (max-width:1000px){
+  /* Su CSS deja top:110px del sticky de escritorio: la foto bajaba y tapaba el título */
+  .dif figure{top:auto}
+  .dif{gap:28px}
+}
+@media (max-width:820px){
+  .x-mapa__b{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .x-mapa__b button{padding:0 8px}
+  .x-car-sec{padding-top:clamp(56px,14vw,80px)!important}
+  .x-split{margin-bottom:22px}
+  .x-cam{gap:26px}
+  .x-cam>div:last-child{order:-1}
+  .x-tower{gap:5px}
+  .x-tower i{height:22px;padding:5px;gap:4px}
+  .x-tower i.now{transform:translateX(8px)}
+  .x-pasos{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:22px 0 18px}
+  .x-pasos button{width:auto;height:auto;aspect-ratio:1;max-width:46px}
+  .x-cam__txt{min-height:11em;font-size:1.1rem}
+}
